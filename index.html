@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Maintenance &amp; Support Review — FY 2026 | Technoland</title>
+
+  <!-- Open Graph / WhatsApp Preview Meta Tags -->
+  <!-- PENTING: Ganti USERNAME & NAMA-REPO dengan link GitHub Pages asli lo agar logo muncul di WhatsApp -->
+  <meta property="og:title" content="IT Maintenance &amp; Support Review — FY 2026" />
+  <meta property="og:description" content="Interim YTD Report per 23 Des 2026: 67 Tiket | 89.6% Solved (60 tuntas) | 2 Open." />
+  <meta property="og:image" content="https://USERNAME.github.io/NAMA-REPO/Logo-Technoland-1.png" />
+  <meta property="og:url" content="https://USERNAME.github.io/NAMA-REPO/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IT Maintenance &amp; Support Review — FY 2026" />
+  <meta name="twitter:description" content="Laporan kinerja IT Support &amp; Maintenance Technoland periode Juni – Desember 2026." />
+  <meta name="twitter:image" content="https://USERNAME.github.io/NAMA-REPO/Logo-Technoland-1.png" />
+
+  <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=BHZhMnHupzM9drZ4XMSt0NN03LOEswtvtICkrkfLZ9Eq2JI2zBI1O4e3RgAE0-1iBgXFNYvViWRCtjVds5DIjVkO8dVtpu_f9f7CE0RIlmRa3qPtyghdR9A90AJH5_pX-GOJ1vPgxfhwrORzIsV1kgVIr6iMUZ2DVu5oDa8NKHkzsJgQtdpIfGX7H0YhOpX0ZLC5h601QYTQQF9hexiToKelgL2xx84F7tabF0FBcdbXZw6h13WTlpA-5hQilXtBCbMwAVfdJS0Q0Gl__7WGAwC6PI3Aet257mtCXuEaEufYJghzuWMLA0N0OsIrjUcI" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F4F6F9;
+      color: #0F172A;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .navy-card {
+      background: linear-gradient(135deg, #0B192C 0%, #152C4A 100%);
+      color: #FFFFFF;
+      border-radius: 14px;
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #FFFFFF !important; }
+      .card { box-shadow: none !important; border: 1px solid #CBD5E1 !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-20">
+
+  <!-- TOP EXECUTIVE BAR -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        
+        <!-- Brand / Title with Technoland Logo -->
+        <div class="flex items-center gap-3">
+          <img src="data:image/png;base64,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" alt="Technoland Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0" />
+          <div class="h-8 w-px bg-slate-200 hidden sm:block"></div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2 mb-0.5">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                INTERIM / YTD • CUTOFF: 23 DES 2026
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-blue-50 text-blue-700 border border-blue-200">
+                8 Hari Tersisa di FY 2026
+              </span>
+            </div>
+            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 leading-snug">
+              Annual IT Maintenance &amp; Support Review <span class="text-blue-700">— FY 2026</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- Controls (Responsive 2-col grid on mobile) -->
+        <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
+          <select id="statusFilter" class="col-span-2 sm:col-span-1 px-3 py-2 text-xs sm:text-sm font-medium bg-slate-50 border border-slate-300 rounded-lg text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-600">
+            <option value="ALL">Status: Semua Tiket</option>
+            <option value="Solved">Status: Solved</option>
+            <option value="Open">Status: Active / Open</option>
+            <option value="Force Close">Status: Force Close</option>
+          </select>
+
+          <label class="cursor-pointer inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+            </svg>
+            <span>Update .xlsx</span>
+            <input id="excelUpload" type="file" accept=".xlsx,.xls,.csv" class="hidden" />
+          </label>
+
+          <button id="toggleSlideBtn" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-white bg-[#0B192C] hover:bg-slate-800 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5" />
+            </svg>
+            <span>Slide Deck</span>
+          </button>
+
+          <button onclick="window.print()" class="col-span-2 sm:col-span-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Export PDF</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN DASHBOARD VIEW -->
+  <main id="dashboardView" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+    
+    <!-- EXECUTIVE BANNER -->
+    <section class="navy-card p-5 sm:p-7">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+        <div class="space-y-2 max-w-3xl">
+          <div class="text-xs font-bold tracking-wider uppercase text-amber-300 flex items-center gap-1.5">
+            <span>●</span> YEAR-TO-DATE (YTD) OPERATIONAL PROGRESS • 10 JUNI – 23 DESEMBER 2026
+          </div>
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+            Laporan ini menyajikan posisi kinerja <strong>Interim (Belum Final Akhir Tahun)</strong> per tanggal <strong>23 Desember 2026</strong> berdasarkan data terbaru <code class="text-emerald-300 font-semibold">Note History Ticket Maintanance</code>. Seluruh grafik dan tabel otomatis menyesuaikan jika Anda mengunggah file Excel terbaru melalui tombol <strong>Update .xlsx</strong>.
+          </p>
+        </div>
+        <div class="bg-white/10 border border-white/15 rounded-xl p-4 shrink-0 min-w-[210px]">
+          <div class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold">Data Scope &amp; Target</div>
+          <div id="bannerTotal" class="text-2xl font-extrabold text-white mt-1">67 Tiket</div>
+          <div id="bannerProjection" class="text-xs text-emerald-300 mt-1">Proyeksi Final: 92.5% Solved</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI CARDS -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Total Tiket</div>
+        <div id="kpiTotal" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">67</div>
+        <div class="text-xs text-slate-500 mt-1">Periode Jun – Des 2026</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-emerald-700 uppercase tracking-wide">Solved Rate</div>
+        <div id="kpiSolvedRate" class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-2">89.6%</div>
+        <div id="kpiSolvedCount" class="text-xs text-slate-500 mt-1">60 tiket tuntas</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-amber-700 uppercase tracking-wide">Active / Open</div>
+        <div id="kpiOpenCount" class="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-2">2</div>
+        <div class="text-xs text-slate-500 mt-1">Perlu follow-up tutup buku</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Force Close</div>
+        <div id="kpiForceCount" class="text-2xl sm:text-3xl font-extrabold text-slate-700 mt-2">5</div>
+        <div class="text-xs text-slate-500 mt-1">Kendala garansi / klien</div>
+      </div>
+    </section>
+
+    <!-- CHARTS ROW 1 -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="card p-5 lg:col-span-2">
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">Tren Volume Tiket Bulanan</h2>
+            <p class="text-xs text-slate-500">Distribusi status Solved, Open, dan Force Close (Jun – Des 2026)</p>
+          </div>
+        </div>
+        <div class="h-64 sm:h-72 relative">
+          <canvas id="monthlyChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card p-5">
+        <h2 class="text-base font-bold text-slate-900">Top Kategori Masalah</h2>
+        <p class="text-xs text-slate-500 mb-4">Proporsi isu utama IT Support</p>
+        <div class="h-64 sm:h-72 relative">
+          <canvas id="categoryChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS ROW 2: TOP CUSTOMERS + OPEN BACKLOG -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="card p-5">
+        <h2 class="text-base font-bold text-slate-900">Top 8 Customer / Klien</h2>
+        <p class="text-xs text-slate-500 mb-4">Berdasarkan total permintaan tiket maintenance</p>
+        <div class="h-72 relative">
+          <canvas id="customerChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card p-5 flex flex-col">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">Active / Open Backlog Watchlist</h2>
+            <p class="text-xs text-slate-500">Daftar tiket berjalan yang ditargetkan selesai sebelum 31 Des 2026</p>
+          </div>
+          <span id="backlogBadge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800">2 Open</span>
+        </div>
+        <div id="backlogList" class="space-y-3 overflow-y-auto max-h-72 pr-1"></div>
+      </div>
+    </section>
+
+    <!-- DETAIL TABLE -->
+    <section class="card p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+        <div>
+          <h2 class="text-base font-bold text-slate-900">Detail Log Tiket Maintenance</h2>
+          <p class="text-xs text-slate-500">Menampilkan seluruh riwayat sesuai filter aktif</p>
+        </div>
+        <input id="searchInput" type="text" placeholder="Cari Case ID, customer, kategori..." class="px-3 py-2 text-xs sm:text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 w-full sm:w-64" />
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-slate-200 text-slate-500 uppercase text-[11px] tracking-wider bg-slate-50">
+              <th class="py-3 px-3 font-semibold">Case ID</th>
+              <th class="py-3 px-3 font-semibold">Tanggal</th>
+              <th class="py-3 px-3 font-semibold">Customer</th>
+              <th class="py-3 px-3 font-semibold">Kategori</th>
+              <th class="py-3 px-3 font-semibold">Distributor</th>
+              <th class="py-3 px-3 font-semibold">Status</th>
+            </tr>
+          </thead>
+          <tbody id="ticketTableBody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SLIDE DECK MODE (WRAPPED STYLE CORPORATE) -->
+  <section id="slideDeckView" class="hidden max-w-4xl mx-auto px-4 pt-8 pb-20">
+    <div class="flex items-center justify-between mb-4">
+      <button id="backToDashboard" class="text-sm font-semibold text-blue-700 hover:underline">&larr; Kembali ke Dashboard</button>
+      <span id="slideCounter" class="text-xs font-bold text-slate-500">Slide 1 / 5</span>
+    </div>
+    <div id="slideStage" class="navy-card p-7 sm:p-12 min-h-[380px] flex flex-col justify-between shadow-xl"></div>
+    <div class="flex items-center justify-between mt-5">
+      <button id="prevSlide" class="px-4 py-2 text-sm font-semibold bg-white border border-slate-300 rounded-lg hover:bg-slate-50">&larr; Sebelumnya</button>
+      <button id="nextSlide" class="px-4 py-2 text-sm font-semibold bg-blue-600 text-white rounded-lg hover:bg-blue-700">Berikutnya &rarr;</button>
+    </div>
+  </section>
+
+  <script>
+    let allTickets = [{"id": "CASE 2026-06-001", "cat": "Aktivasi-MS Office 365", "month": "Jun", "day": "Rabu", "date": "2026-06-10", "time": "14:45", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. MASINDO MULTI PRATAMA", "status": "Solved", "prod": "WPS Office 2019", "issue": "Mohon bantuan terkait kendala pada proses instalasi ulang WPS Office 2019 Business Edition.\nSaat ini, file installer yang terdapat pada link di sertifikat lisensi masih dapat diunduh dengan baik. Namun, ketika proses instalasi dijalankan, instalasi mengalami kendala karena proses download komponen tidak berjalan dan cenderung berhenti (stuck), sehingga instalasi tidak dapat diselesaikan.\nSebagai bahan pengecekan lebih lanjut, kami lampirkan capture/screenshot kendala yang terjadi.\nSaya lampirkan juga Sertifikat license di attachment.\nKetika kami mencoba mendownload source dari internet, maka key number tersebut tidak dapat di aktivasi.", "update": "seluruh license tersebut sudah melewati masa after sales service dari WPS pusat selama 3 tahun, maka tidak bisa dilakukan reset license.\nJadi seluruh license tersebut tidak bisa dipindah ke device lain."}, {"id": "CASE 2026-06-002", "cat": "Aktivasi-MS Office 365", "month": "Jun", "day": "Rabu", "date": "2026-06-10", "time": "14:45", "cust": "PT. Paramount Enterprise int", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Case limit MAK PT. Paramount Enterprise int\nBerikut datanya\n \nKEY : 4XN8Y-T62QQ-T6Y6Q-QJ92R-QGR27\nDomain ny a : ptparamountenterprise.onmicrosoft.com\nOrder id :  790fcd36e227", "update": "25 june, limit aktivasi key sudah di naikkan, tapi saat di coba di user, masih belum bisa"}, {"id": "CASE 2026-06-003", "cat": "Hardware-SSD", "month": "Jun", "day": "Kamis", "date": "2026-06-11", "time": "17:38", "cust": "PT. Studio Rancang Ubran Plus", "dist": "-", "status": "Solved", "prod": "Lenvo Legion Pro 5 ( PN : PF4C1YMD", "issue": "Laptop Hang & Freeze lalu kemudian Ssd tidak terbaca", "update": "Kamis 18 Juni 26, teknisi lenovo visit, replace SSD||Wait schedule visit dari teknisi Lenovo"}, {"id": "CASE 2026-06-004", "cat": "Aktivasi-MS Office 365", "month": "Jun", "day": "Jumat", "date": "2026-06-12", "time": "17:03", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "mohon dibantu Problem Limit Activation AN PUJI HARIYADI Ms Office LTSC Standard 2021 Key : QKPMD", "update": "Close Jumat 19 Juni 26, karena salah open ticket pihak disti nya  || Selasa 17 Juni 26, sdh ada folow up by email dari microsoft to disti||Wait dari Disti (Bu Della)"}, {"id": "CASE 2026-06-005", "cat": "Aktivasi-MS Office 365", "month": "Jun", "day": "Jumat", "date": "2026-06-12", "time": "17:38", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Problem Limit Activation Ms Excel 2021 Cabang Batam_AN ANDRI MODJO- FNC8P", "update": "Info tim Disti, pembelian bkn di Technoland||Wait dari Disti (Pak Denny)"}, {"id": "CASE 2026-06-006", "cat": "Hardware-LCD", "month": "Jun", "day": "Jumat", "date": "2026-06-12", "time": "17:39", "cust": "PT. Primacom Interbuana", "dist": "-", "status": "Solved", "prod": "Dell Lattiitude 3440", "issue": "Terdapat garis kecil panjang horizontal di layar", "update": "Selasa 17 Juni 26, sudah solved, pergantian layar oleh teknisi Dell|||Sudah di visti tgl 15 Juni 26, namun yg problem ada di garis kecil horizontal pada layar, ssd di simpan oleh user, laptop tdk membaca ssd karena ssd nya di lepas dan dismpen oleh user. akan di re-visit kembali untuk pergantian Layar"}, {"id": "CASE 2026-06-007", "cat": "Aktivasi-MS Office 365", "month": "Jun", "day": "Jumat", "date": "2026-06-19", "time": "10:20", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Problem Limit Activation AN PUJI HARIYADI Ms Office LTSC Standard 2021 Key : QKPMD", "update": "Selasa 23 Juni, limit sudah di tambahi 2x oleh microsoft|Wait call dari Microsoft"}, {"id": "CASE 2026-06-008", "cat": "Aktivasi-MS Office 365", "month": "Jun", "day": "Senin", "date": "2026-06-22", "time": "13:00", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "problem install ulang user Cabang Bogor. User mengganti Hardisk dengan SSD yang baru, sehingga diperlukan instal ulang MS Excel 2021. Berikut kami lampirkan capture kendalanya:", "update": "Kamis 25 Jun aktivasi limit key sudah di tambahkan|senin 22 jun 26, done raise ticket by disti to microsoft"}, {"id": "CASE 2026-06-009", "cat": "Hardware-Server", "month": "Jun", "day": "Selasa", "date": "2026-06-23", "time": "11:00", "cust": "PT. MNC Securitas", "dist": "HPE", "status": "Force Close", "prod": "HPE ProLiant DL380 Gen10", "issue": "Server mengalami crash/reboot dan saat ini tertahan di layar Server Health Summary dengan indikasi error hardware fatal pada Processor 1. Berikut adalah log Critical Log Entries yang tertera pada layar monitor:", "update": "waiting progress update perpanjang Warranty |Info Principal HPE, unit sdh tdk Warrany, menunggu konfrim terkait biaya"}, {"id": "CASE 2026-07-001", "cat": "Aktivasi-MFA MS Office 365", "month": "Jul", "day": "Kamis", "date": "2026-07-02", "time": "16:35", "cust": "PT. Korindo Group", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Microsoft", "issue": "Permasalahanya ada pada global admin nya lupa  terkait password dan tidak mengetahui siapa yang memegang MFA nya..\nMohon di bantu reset, agar muncul login dan password nya..", "update": "Sudah di Revoke MFA nya"}, {"id": "CASE 2026-07-002", "cat": "Aktivasi-MFA MS Office 365", "month": "Jul", "day": "Senin", "date": "2026-07-06", "time": "09:35", "cust": "PT. Korindo Group", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Microsoft", "issue": "Permasalahanya ada pada global admin nya lupa  terkait password dan tidak mengetahui siapa yang memegang MFA nya..\nMohon di bantu reset, agar muncul login dan password nya..", "update": "On Remote laptop user"}, {"id": "CASE 2026-07-003", "cat": "Aktivasi-MFA MS Office 365", "month": "Jul", "day": "Jumat", "date": "2026-07-03", "time": "16:15", "cust": "PT. Parkland World Indo", "dist": "PT. Tech data", "status": "Solved", "prod": "-", "issue": "Permasalahan \nUser admin tidak bisa login karena kalo mo coba login, minta authenticator kode langsung\nSedangkan Authotenticator nya di HP PIC yang lama yang orng nya sudah resign\nMinta dibantu untuk minta  diremove authenticator nya apakah bisa", "update": "Sudah di Revoke MFA nya"}, {"id": "CASE 2026-07-004", "cat": "Aktivasi-MFA MS Office 365", "month": "Jul", "day": "Senin", "date": "2026-07-06", "time": "14:02", "cust": "PT. Korindo Group", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Mohon di bantu untuk revoke pada akun admin MS kedua domain ini,\nTerkendala karena belum Authenticator MFA..", "update": "Sudah di Revoke MFA nya"}, {"id": "CASE 2026-07-005", "cat": "Aktivasi-MS Office 365", "month": "Jul", "day": "Rabu", "date": "2026-07-08", "time": "08:45", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Tech data", "status": "Force Close", "prod": "-", "issue": "problem license berikut, ketika user  dicoba melakukan instal ulang Ms Office 2021 muncul pesan berikut \"Your installation cannot be activated because you have activated up to the limit of your Multiple Activation Key. Consult your administrator for further help.\" .  Kendala tersebut terjadi karena device mengalami kerusakan pada SSD, sehingga Ms Office 2021 perlu di lakukan instal. Berikut kami lampirkan capture kendalanya", "update": "16 Jul sudah di up limit key nya"}, {"id": "CASE 2026-07-006", "cat": "Aktivasi-MS Office 365", "month": "Jul", "day": "Senin", "date": "2026-07-13", "time": "11:27", "cust": "PT. Hwaeseung Indonesia", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "User tidak bisa install office karena ada error limit MAK \n\nCase limit MAK PT. Hwaeseung Indonesia \nKey : 4WRD9-NWR9G-VT8WG-KB96R-2KGJ8\nDomain Ms               : hshwi.onmicrosoft.com", "update": "13 Jul Sudah di open ticket oleh Disti"}, {"id": "CASE 2026-07-007", "cat": "OnSite - Windows 11 (Install)", "month": "Jul", "day": "Rabu", "date": "2026-07-15", "time": "14:27", "cust": "PT. Studio Rancang Urban", "dist": "-", "status": "Solved", "prod": "-", "issue": "Karyawan baru di Urban tidak bisa login dgn akun nya. Perlu di reset ulang windows nya", "update": "-"}, {"id": "CASE 2026-07-008", "cat": "OnRemote - Windows 10", "month": "Jul", "day": "Senin", "date": "2026-07-20", "time": "10:12", "cust": "PT. Sinergi Global Indonesia", "dist": "-", "status": "Solved", "prod": "-", "issue": "Eror login Error Login Microsoft | error AADSTS5000611 | muncul error KDFv1", "update": "update ke windows version 22H2"}, {"id": "CASE 2026-07-009", "cat": "AutoDesk", "month": "Jul", "day": "Senin", "date": "2026-07-27", "time": "10:00", "cust": "PT. Paramount Enterprises", "dist": "PT. Metrodata", "status": "Solved", "prod": "AutoDesk", "issue": "Auto Desk Eror", "update": "Silakan dilakukan pembersihan dan uninstall Autodeks dengan cara link berikut.\nhttps://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Clean-uninstall.html\n\n\nbila sudah, coba dilakukan install ulang semua. \nUntuk kedepannya permasalahan uninstall dan instalasi Autodesk, mohon pastikan dulu sdh mengikuti Langkah di link yang sudah saya berikan. Supaya issue nya tidak banyak terjadi keanehan. thx"}, {"id": "CASE 2026-07-010", "cat": "Aktivasi-MS Office 365", "month": "Jul", "day": "Selasa", "date": "2026-07-28", "time": "08:45", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Kendala tersebut terjadi karena Pergantiaan Dari Laptop Lama Ke Laptop Baru, sehingga  Ms Office 2024   perlu di lakukan instal", "update": "-"}, {"id": "CASE 2026-08-001", "cat": "AutoDesk", "month": "Aug", "day": "Selasa", "date": "2026-08-04", "time": "10:56", "cust": "PT. Nataneka Asimetris", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "AutoDesk", "issue": "-", "update": "-"}, {"id": "CASE 2026-08-002", "cat": "OnSite - Windows 11 (Install)", "month": "Aug", "day": "Selasa", "date": "2026-08-04", "time": "13:56", "cust": "PT. Studio Rancang Ubran Plus", "dist": "-", "status": "Solved", "prod": "Windows 11", "issue": "Reset Laptop user PT Urban yg Resign", "update": "-"}, {"id": "CASE 2026-08-003", "cat": "OnRemote - Windows 1", "month": "Aug", "day": "Rabu", "date": "2026-08-05", "time": "14:30", "cust": "PT. Studio Rancang Ubran Plus", "dist": "-", "status": "Solved", "prod": "-", "issue": "Remote Laptop user PT Urban a.n Echa, cek part number battry laptop Dell", "update": "-"}, {"id": "CASE 2026-08-004", "cat": "Enscape", "month": "Aug", "day": "Kamis", "date": "2026-08-07", "time": "14:27", "cust": "PT. Alam Sutera Reality, Tbk", "dist": "PT. ACA Pasific", "status": "Solved", "prod": "Enscape", "issue": "Dari license101@alamsutera.co.id  mau pindahin ke license05@alamsutera.co.id", "update": "-"}, {"id": "CASE 2026-08-005", "cat": "OnRemote - Windows 11", "month": "Aug", "day": "Senin", "date": "2026-08-10", "time": "13:27", "cust": "PT. Studio Rancang Ubran Plus", "dist": "-", "status": "Solved", "prod": "-", "issue": "VPN urban not connect di laptop user a.n Naili", "update": "Update Regedit"}, {"id": "CASE 2026-08-006", "cat": "Hardware-Harddisk", "month": "Aug", "day": "Selasa", "date": "2026-08-11", "time": "09:27", "cust": "PT. Technoland", "dist": "-", "status": "Solved", "prod": "-", "issue": "Replace HDD to SSS laptop HP EliteBook 820 G2 | SN : 5CG550370P", "update": "replace ssd, install win 11, set up login akun office 365"}, {"id": "CASE 2026-08-007", "cat": "Mikrotik", "month": "Aug", "day": "Rabu", "date": "2026-08-19", "time": "09:27", "cust": "PT. Studio Rancang Ubran Plus", "dist": "-", "status": "Solved", "prod": "-", "issue": "Setting mikroktik untuk VPN di kantor urban di buaran agar konek ke NAV tdk putus-nyambung", "update": "Setting mangle, queue"}, {"id": "CASE 2026-08-008", "cat": "Printer", "month": "Aug", "day": "Rabu", "date": "2026-08-19", "time": "15:27", "cust": "PT. Studio Rancang Ubran Plus", "dist": "-", "status": "Solved", "prod": "-", "issue": "Printer brother toruble, user a.n Bu Yodie gagal cetak", "update": "Setting konfigurasi Printer Brother"}, {"id": "CASE 2026-08-009", "cat": "AutoDesk", "month": "Aug", "day": "Kamis", "date": "2026-08-20", "time": "14:40", "cust": "CV. Genesis", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "AutoDesk", "issue": "Gagal input license serial number", "update": "Untuk aktivasi lisensi AutoCAD tidak menggunakan Serial Number ya, sekarang untuk aktivasi menggunakan email saja. Berikut saya lampirkan untuk tutorialnya."}, {"id": "CASE 2026-08-010", "cat": "Hardware-Harddisk", "month": "Aug", "day": "Kamis", "date": "2026-08-20", "time": "14:40", "cust": "PT. Technoland", "dist": "-", "status": "Solved", "prod": "-", "issue": "Replace ssd laptop technoland user a.n Meli", "update": "replace ssd, install win 11, set up login akun office 365"}, {"id": "CASE 2026-08-011", "cat": "Enscape", "month": "Aug", "day": "Jumat", "date": "2026-08-21", "time": "10:40", "cust": "PT. Alam Sutera", "dist": "PT. ACA Pacific", "status": "Solved", "prod": "Enscape", "issue": "Apakah 1 nama perusahaan hanya bisa menggunakan 1 email ?\nJika boleh PT Alam Sutera Realty ingin mengajukan pecah email menjadi seperti berikut\n\n1. enscape solo #A-S02285065 license02@alamsutera.co.id\n2. enscape solo #A-S02476510 tetap di license05@alamsutera.co.id", "update": "-"}, {"id": "CASE 2026-08-012", "cat": "OnRemote - MS Office 365", "month": "Aug", "day": "Rabu", "date": "2026-08-26", "time": "09:40", "cust": "PT. Ciputra", "dist": "PT. ACA Pacific", "status": "Solved", "prod": "-", "issue": "Remote by Teams case MS 365 di Macbook", "update": "-"}, {"id": "CASE 2026-08-013", "cat": "OnRemote - MS Office 365", "month": "Aug", "day": "Kamis", "date": "2026-08-27", "time": "09:12", "cust": "PT. Ciputra", "dist": "-", "status": "Solved", "prod": "MS Project", "issue": "Remote by Ultra viewer, install MS Project", "update": "-"}, {"id": "CASE 2026-08-014", "cat": "Sketchup - Enscape - Trimble", "month": "Aug", "day": "Kamis", "date": "2026-08-27", "time": "09:33", "cust": "PT. Ciputra", "dist": "PT. ACA Pacific", "status": "Solved", "prod": "Sketchup | Enscape | Trimble", "issue": "Mohon dibantu untuk license dibawah ini email adminnya masih nyangkut di email peter.mulianto@ciputra.com \n\ndiganti ke email SH1CRG.License@ciputra.com\n\nDan untuk email peter.mulianto ini tolong dihapus dari admin maupun user. \n\n\nTerima kasih", "update": "-"}, {"id": "CASE 2026-08-015", "cat": "Aktivasi-MFA MS Office 365", "month": "Aug", "day": "Jumat", "date": "2026-08-28", "time": "10:51", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Force Close", "prod": "Microsoft", "issue": "Problem Limit Activation MS Office 2021_AN MUHAMAD AGUNG NUGROHO_Key 62YG4", "update": "OrderID dengan tidak Match, End User tidak melakukan pembelian Key tsb pada Technoland||9 sept sen email ke Sistech utk maksure antara OderID dengan Producy Kye |Sen 31 Agt dpt update : Nomor Order ID dgn Product Key Tidak Match"}, {"id": "CASE 2026-08-016", "cat": "Enscape", "month": "Aug", "day": "Senin", "date": "2026-08-31", "time": "15:24", "cust": "PT. Alam Sutera Reality, Tbk", "dist": "PT. ACA Pacific", "status": "Solved", "prod": "Enscape", "issue": "Open Case  Enscape Alam Sutera - Perubahan email", "update": "Sudah Meet dengan tim disti |Nanti arahkan user nya utk buka link ini http://localhost:30304/\nSetelah itu nanti arahkan user nya utk dijadwalkan zoom utk dibantu remote secara online apabila mereka sudah urgent utk disolve issue nya segera"}, {"id": "CASE 2026-09-001", "cat": "Teamviewer", "month": "Sep", "day": "Rabu", "date": "2026-09-02", "time": "09:29", "cust": "PT. Medifarma Laboratiories", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Teamviewer", "issue": "Mohon dibantu untuk link aktivasi ini, waktu di klik,  Muncul pop up “We couldn't activate your license”.\nTerlampir capture screenshot..", "update": "-"}, {"id": "CASE 2026-09-002", "cat": "Trimble", "month": "Sep", "day": "Rabu", "date": "2026-09-02", "time": "10:29", "cust": "PT. Miniso Lifestyle Trading Indonesia", "dist": "PT. ACA Pacific", "status": "Solved", "prod": "Trimble", "issue": "By WA ke Pak Rudy", "update": "Aplikasi sdh bisa digunakan kembali, suka gagal sign in, namun nanti bisa sing in||Mau on Schedule mee teams hari jumat 4 Sept 2026"}, {"id": "CASE 2026-09-003", "cat": "Hardware-RAM", "month": "Sep", "day": "Kamis", "date": "2026-09-02", "time": "17:00", "cust": "PT. Technoland", "dist": "-", "status": "Solved", "prod": "-", "issue": "Laptop nya Bu Denis Bunyi beep 1x saat nyala lalu mati, dan tdk bisa nyala kembali", "update": "Lepas RAM dan bersihkan"}, {"id": "CASE 2026-09-004", "cat": "Aktivasi-MS Office 365", "month": "Sep", "day": "Jumat", "date": "2026-09-04", "time": "11:35", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation Ms Office 2024_AN Hendra_Key 2024 : J6MN8_Br Lampung", "update": "9 Sept sdh berhasil di tambahkan limit Aktivasi nya|4 Sept 2026 sdh di open ticket ke principal, nomor Ticket : 2609040010000649"}, {"id": "CASE 2026-09-005", "cat": "Aktivasi-MS Office 365", "month": "Sep", "day": "Rabu", "date": "2026-09-08", "time": "08:45", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Tech data", "status": "Force Close", "prod": "-", "issue": "problem license berikut, ketika user  dicoba melakukan instal ulang Ms Office 2021 muncul pesan berikut \"Your installation cannot be activated because you have activated up to the limit of your Multiple Activation Key. Consult your administrator for further help.\" .  Kendala tersebut terjadi karena device mengalami kerusakan pada SSD, sehingga Ms Office 2021 perlu di lakukan instal. Berikut kami lampirkan capture kendalanya", "update": "8 Sept Info dari Microsoft batas limit aktivasi sdh mencapai maksimum (5kali)|Masih Failure dan di open tiket ulang|16 Jul sudah di up limit key nya"}, {"id": "CASE 2026-09-006", "cat": "Aktivasi-MS Office 365", "month": "Sep", "day": "Jumat", "date": "2026-09-11", "time": "15:10", "cust": "PT. Rintis Sejahterah", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Office LTSC Standard 2021\nEnd User : PT. Rintis Sejahterah\nOrderID : bfde1e54841c", "update": "15 Sept : Berikut nomor tiketnya : 2609150010000894"}, {"id": "CASE 2026-09-007", "cat": "Aktivasi-MS Office 365", "month": "Sep", "day": "Jumat", "date": "2026-09-11", "time": "15:10", "cust": "PT. Rintis Sejahterah", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Ms Office LTSC Standard 2024", "issue": "Office LTSC Standard 2024\nEnd User : PT. Rintis\nOrderID : fcfbeac94104", "update": "16 Sept : limit MAK Berhasil di tambahkan 2kali | 14 Sept : tiketnya sudah kami open ya dengan nomor : 2609140010000529"}, {"id": "CASE 2026-09-008", "cat": "Aktivasi Windows Server 2022 Standard", "month": "Sep", "day": "Senin", "date": "2026-09-14", "time": "16:58", "cust": "PT. Merapi Utama Pharma", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Windows Server 2022 Standard", "issue": "Setelah migrasi server, muncul eror tersebut.", "update": "15 Sept : Done raise tiket : 2609150010000869"}, {"id": "CASE 2026-09-009", "cat": "Revoke Account Microsoft", "month": "Sep", "day": "Senin", "date": "2026-09-21", "time": "20:28", "cust": "PT. Ramayana", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Microsoft", "issue": "Account login nya:\n\nRichard.hadi@ramayana.co.id", "update": "22 Sept : Done Revoke"}, {"id": "CASE 2026-09-010", "cat": "Hardware-Heatsink", "month": "Sep", "day": "Kamis", "date": "2026-09-24", "time": "", "cust": "PT. Studio Rancang Ubran Plus", "dist": "-", "status": "Open", "prod": "-", "issue": "Pengecekkan Fan laptop user  Urabn a.n Caroline,", "update": "3 Nov sdh di PO. Menunggu spare part di akhir Desember ||| Perlu Pergantian sparepart heatsing"}, {"id": "CASE 2026-09-011", "cat": "Aktivasi-MS Office 365", "month": "Sep", "day": "Senin", "date": "2026-09-28", "time": "13:44", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Ms Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation Ms Office 2021_AN NOORTJAHJA PRASIDHA WARDHANA_Key 2021 : NTDV6", "update": "29 Sept done aktivasi di tambah |28 Sept : Done raise tiket 2609280030001922"}, {"id": "CASE 2026-10-001", "cat": "Aktivasi-MS Office 365", "month": "Oct", "day": "Rabu", "date": "2026-10-14", "time": "08:44", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Excel 2021 & PPT 2021", "issue": "Help : Problem Limit Activation MS Excel 2021 & Ms PPT 2021_AN MULYONO_Key (Excel 2021 : NGCG4 & PPT 2021 : M8VHN) | 2610140030000895", "update": "19 Okt untuk product PowerPoint LTSC 2021 batas limit activasi telah di naikan ya\nuntuk product Microsoft Excel LTSC 2021 microsoft tidak dapat menaikkan batas aktivasi lebih lanjut karena sudah mencapai limit 5|14 Okt  tiketnya sudah kami open ya dengan nomor : 261014003000089"}, {"id": "CASE 2026-10-002", "cat": "Aktivasi-MS Office 365", "month": "Oct", "day": "Rabu", "date": "2026-10-14", "time": "09:02", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2024", "issue": "Help : Problem Limit Activation Ms Office 2024_AN BRIGITA ANGGI AMERDA_Key Ms Office 2024 : C7P8M | 2610140030000957", "update": "14 Okt tiketnya sudah kami open ya dengan nomor : 2610140030000957"}, {"id": "CASE 2026-10-003", "cat": "Hardware-Laptop", "month": "Oct", "day": "Jumat", "date": "2026-10-16", "time": "11:30", "cust": "PT. Ciputra Balai Property", "dist": "Lenovo", "status": "Force Close", "prod": "ThinkPad L13 2-in-1 Gen 5", "issue": "Lenovo Support Case 2033281968", "update": "Dear team Lenovo IDO Premier\n\nBerikut saya lampirkan capture & video hasil pengecekkan\n\nA1: Masuk ke BIOS (F1) dan konfirmasi apakah klik di pojok kiri atas berfungsi (Ya/Tidak).\nYa\nA2: Masuk ke diagnostic (F10) dan konfirmasi apakah klik di pojok kiri atas berfungsi (Ya/Tidak).\nYa"}, {"id": "CASE 2026-10-004", "cat": "Aktivasi-MS Office 365", "month": "Oct", "day": "Senin", "date": "2026-10-19", "time": "15:10", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Microsoft Excel LTSC 2021", "issue": "Help : Problem Limit Activation Order ID_AN ERWIN EFFENDI_Key 2021 : 7VHWQ", "update": "20 Okt Done raise tiket 2610200030000458"}, {"id": "CASE 2026-10-005", "cat": "Aktivasi-MS Office 365", "month": "Oct", "day": "Kamis", "date": "2026-10-22", "time": "10:49", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Microsoft Excel LTSC 2021", "issue": "Help : Problem Limit Activation Ms Excel 2021_AN BAKHTIAR INSAN DWI KUNCORO_Key 2021 : VG9NY", "update": "22 Okt Untuk issue \"Increase Limit activation\" tiketnya sudah kami open ya dengan nomor : 2610220030001492‎"}, {"id": "CASE 2026-11-001", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Senin", "date": "2026-11-02", "time": "11:25", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2021 - On Premises", "issue": "Help : Problem Limit Activation Ms Office 2021_AN REZZA WINAR NUGROHO_Key 2021 : 2VQNG", "update": "4 Nov  Limit Activation Ms Office 2024 nya sudah di naikan ya menjadi 2. |2 Nov tiketnya sudah kami open ya dengan nomor : 2611020030001922‎"}, {"id": "CASE 2026-11-002", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Selasa", "date": "2026-11-03", "time": "11:25", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2024", "issue": "Help : Problem Limit Activation Ms Office 2024_AN SANDI RAMDANI_Key (Office 2024 : B6KFF) | 2611040030000058", "update": "5 Nov  Limit Activation Ms Office 2024 nya sudah di naikan ya menjadi 2. Silahkan di coba Kembali aktivasi Office 2024 nya |4 Nov tiketnya sudah kami open ya dengan nomor : 2611040030000058‎"}, {"id": "CASE 2026-11-003", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Rabu", "date": "2026-11-05", "time": "11:15", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "-", "status": "Solved", "prod": "Office LTSC Standard 2021 - On Premises", "issue": "Help : Problem Limit Activation Ms Office 2021_AN SURYO NUGROHO_Key JMNF8", "update": "27 Nov Sudah bisa untuk di lakukan aktifasi Kembali ya||Di Synex : Disti minta kita cari tahu Subscription ID/Subscription GUID nya ||| Di sistech Order ID : 2bd0d16b2613, ada, tetapi product key bukan JMNF8. Dan Product key tsb, tidak ada di list Sistech||6 Nov tiketnya sudah kami open ya dengan nomor : 2611060030002615‎"}, {"id": "CASE 2026-11-004", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Rabu", "date": "2026-11-05", "time": "12:15", "cust": "PT. Paramount Enterprise", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "MS Office LTSC Standard 2021", "issue": "Help : Case Limit MAK PT Paramount Enterprise | key : BGDP6", "update": "11 Nov Berikut info dari tim support : \n\nWe have received confirmation from our backend team that the activation limit has been successfully increased by 2, as requested.\nPlease find the details below:\nSubscription name: Office LTSC Standard 2021\nSubscription GUID: c100cdd2-7f85-4795-ca61-9c9521bca33d\nSeat count: 1\nPurchase date: March 15, 2022\nFirst five characters of the impacted product key: BGDP6\nActivation limit increase: 2\n\nSilahkan aktivasi kembali, tiket kami close |9 Nov done raise ticket : 2611090030001338"}, {"id": "CASE 2026-11-005", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Rabu", "date": "2026-11-11", "time": "17:32", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Microsoft Excel LTSC 2021", "issue": "Problem Limit Activation Microsoft Excel LTSC 2021_AN LAMRIA ELIZA SIRAIT_Key 2021 : HCXFX", "update": "15 Dec sdh dilakukan cek keseluruhan Order ID pada disti, tidak ada yg terhubung dgn Product Key yang di maksud |||  11 Dec Dear Pak @Rizky Novialdy, Terkait Product Excel LTSC 2021, Key : HCXFX Status kami check pending ||20 Nov Dear Pak @Kesuma Arditya  Bila  Product Key: HCXFX tidak cocok dengan order ID : 93b714b9510a . Bolehkan di infokan Product Key nya yang cocok dengan Order ID tersebut?||17 Nov Mohon update nya terkait invoice ID / ID Faktur ? |||12 Nov Dari dari order ID 93b714b9510a Bisa tolong infokan Invoice ID nya ? |||12 Nov Untuk issue \"Increase Limit activation Ms Excel 2021\" tiketnya sudah kami open ya dengan nomor : 2611120030002013‎"}, {"id": "CASE 2026-11-006", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Kamis", "date": "2026-11-12", "time": "13:42", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation Ms Office 2021_AN NIKEN FITRI SYAHRANI_2021 : XYC9W", "update": "16 Nov Silahkan coba aktivasi kembali, tiket kami close | | 12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002831"}, {"id": "CASE 2026-11-007", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Kamis", "date": "2026-11-12", "time": "13:44", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation Ms Office 2021_AN ARGO TRI HAPSORO_Key 2021 : FP47V", "update": "25 Nov Untuk Ms Office 2021 ini sudah di naikan yg limit aktivasinya, silahkan di coba Kembali ||20 Nov Order ID: a5c898406098 \nSoftware: Office LTSC Standard 2021\nPurchase Date: December 15, 2021, at 12:49:21 UTC\nProduct Key (First 5 Characters): WF8XQ |||17 Nov Bisa tolong info data berikut : Subscription ID : … ?|||12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002930‎"}, {"id": "CASE 2026-11-008", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Kamis", "date": "2026-11-12", "time": "13:45", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation MS OFFICE 2021_AN RIZA AHMAD MUBARIK_Key 2021 : HJTDN", "update": "2 Dec kami open Kembali tiketnya dengan nomor : 2612020030003742||12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002881‎"}, {"id": "CASE 2026-11-009", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Kamis", "date": "2026-11-19", "time": "14:35", "cust": "PT. Paramount Enterprise", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "Office LTSC Standard 2021", "issue": "Help : Problem  Limit MAK Ms Office Ltsc Standard 2021- Paramount - Key : 89PPN", "update": "23 Nov Silahkan aktivasi kembali, tiket kami close || 20 Nov Done raise tiket : 2611200030000416"}, {"id": "CASE 2026-11-010", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Jumat", "date": "2026-11-20", "time": "16:10", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation Ms Excel 2021_AN ROHWAN_Key 2021 : 3BNJB", "update": "1 Des  (sdh di infokan ke Pak Bariq) Tim Support tidak bisa menemukan tenant nya yang mana dan resellernya menurut support bukan dari technoland. |||20 Nov tiketnya sudah kami open ya dengan nomor : 2611200030002877"}, {"id": "CASE 2026-11-011", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Jumat", "date": "2026-11-20", "time": "17:33", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation Ms Excel 2024_AN ADI SYAHPUTRA_Key 2024: BH3NP", "update": "26 Nov sudah bisa di lakukan aktivasi Kembali ya. Silahkan di coba dan di tunggu update nya || 23 Nov  tiketnya sudah kami open ya dengan nomor : 2611230030000718 ‎"}, {"id": "CASE 2026-11-012", "cat": "Aktivasi-MS Office 365", "month": "Nov", "day": "Selasa", "date": "2026-11-24", "time": "14:30", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Office LTSC Standard 2021", "issue": "Help : Problem Limit Activation Ms Office 2021_AN ST YUSIE PARIPURNA_Key 2021 : Q9VN3", "update": "26 Nov sudah berhasil menaikan limit aksivasi |25 Nov tiketnya sudah kami open ya dengan nomor : 2611250030000832"}, {"id": "CASE 2026-12-001", "cat": "WatchGuard", "month": "Dec", "day": "Selasa", "date": "2026-12-01", "time": "14:30", "cust": "PT. Asuransi Umum Mega", "dist": "PT. Sistech Kharisma", "status": "Solved", "prod": "WatchGuard Endpoint Security 360", "issue": "Multiple Endpoints Stuck in \"Unprotected\" State After Restart & Console Reinstall (WatchGuard Endpoint Security 360", "update": "Number  Case # 02541823"}, {"id": "CASE 2026-12-002", "cat": "Aktivasi-MS Office 365", "month": "Dec", "day": "Senin", "date": "2026-12-07", "time": "16:30", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. PAX8", "status": "Solved", "prod": "MICROSOFT EXCEL 2024", "issue": "Help : Problem Limit Activation MS EXCEL 2024_AN ANDRI PRIYONO_Key 2024: N7VV8", "update": "16 Dec sudah di increase key |||14 Dec  Number case PAX30645609"}, {"id": "CASE 2026-12-003", "cat": "Aktivasi-MS Office 365", "month": "Dec", "day": "Selasa", "date": "2026-12-08", "time": "13:36", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Synnex Metrodata Indonesia", "status": "Solved", "prod": "Excel LTSC 2021", "issue": "Help : Problem Limit Activation Ms Excel 2021_AN WAHYU KUNCORO PAMUNGKAS_Key 2021 : 9NBFK", "update": "23 Dec setelah di cek Disti Order ID yang diberikan berbeda dengan product Key yg diberikan  | 22 Dec baru di open Ticket"}, {"id": "CASE 2026-12-004", "cat": "Aktivasi-MS Office 365", "month": "Dec", "day": "Jumat", "date": "2026-12-18", "time": "11:41", "cust": "PT. Sumber Alfaria Trijaya, Tbk", "dist": "PT. Tech data", "status": "Open", "prod": "Office LTSC Standard 2021 - On Premises", "issue": "Problem Limit Activation Ms Office 2021_AN FERDINAN SINAMBELA_Key 2021 : 44NWB - [#280038]", "update": "22 Dec sdh open ticket ke PT Tech Data |22 Dec baru di crosscek, ternyata beli nya sama Tech Data | 21 Dec [sdh di info ke pak bariq] Mohon maaf untuk Order ID : 9625f94240da tersebut setelah kami check internal sepertinya bukan pembelian di SMI (karena tidak ada juga di parter portal SMI)"}];
+    let monthlyChartInstance = null;
+    let categoryChartInstance = null;
+    let customerChartInstance = null;
+    let currentSlide = 0;
+
+    const statusBadgeClass = (s) => {
+      if (s === 'Solved') return 'bg-emerald-50 text-emerald-700 border border-emerald-200';
+      if (s === 'Open') return 'bg-amber-50 text-amber-800 border border-amber-200';
+      return 'bg-slate-100 text-slate-700 border border-slate-300';
+    };
+
+    function getFilteredTickets() {
+      const status = document.getElementById('statusFilter').value;
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
+      return allTickets.filter(t => {
+        const matchStatus = (status === 'ALL') || (t.status === status);
+        const matchQ = !q ||
+          (t.id || '').toLowerCase().includes(q) ||
+          (t.cust || '').toLowerCase().includes(q) ||
+          (t.cat || '').toLowerCase().includes(q) ||
+          (t.dist || '').toLowerCase().includes(q);
+        return matchStatus && matchQ;
+      });
+    }
+
+    function renderAll() {
+      const filtered = getFilteredTickets();
+
+      const totalAll = allTickets.length;
+      const solvedAll = allTickets.filter(t => t.status === 'Solved').length;
+      const openAll = allTickets.filter(t => t.status === 'Open').length;
+      const forceAll = allTickets.filter(t => t.status === 'Force Close').length;
+      const solvedRate = totalAll ? ((solvedAll / totalAll) * 100).toFixed(1) : '0.0';
+      const projRate = totalAll ? (((solvedAll + openAll) / totalAll) * 100).toFixed(1) : '0.0';
+
+      document.getElementById('kpiTotal').textContent = totalAll;
+      document.getElementById('kpiSolvedRate').textContent = solvedRate + '%';
+      document.getElementById('kpiSolvedCount').textContent = solvedAll + ' tiket tuntas';
+      document.getElementById('kpiOpenCount').textContent = openAll;
+      document.getElementById('kpiForceCount').textContent = forceAll;
+      document.getElementById('bannerTotal').textContent = totalAll + ' Tiket';
+      document.getElementById('bannerProjection').textContent = 'Proyeksi Final: ' + projRate + '% Solved';
+      document.getElementById('backlogBadge').textContent = openAll + ' Open';
+
+      renderMonthlyChart(filtered);
+      renderCategoryChart(filtered);
+      renderCustomerChart(filtered);
+      renderBacklog();
+      renderTable(filtered);
+    }
+
+    function renderMonthlyChart(data) {
+      const order = ['Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      const solved = order.map(m => data.filter(t => t.month === m && t.status === 'Solved').length);
+      const open = order.map(m => data.filter(t => t.month === m && t.status === 'Open').length);
+      const force = order.map(m => data.filter(t => t.month === m && t.status === 'Force Close').length);
+
+      if (monthlyChartInstance) monthlyChartInstance.destroy();
+      monthlyChartInstance = new Chart(document.getElementById('monthlyChart'), {
+        type: 'bar',
+        data: {
+          labels: order,
+          datasets: [
+            { label: 'Solved', data: solved, backgroundColor: '#10B981', borderRadius: 4 },
+            { label: 'Open', data: open, backgroundColor: '#F59E0B', borderRadius: 4 },
+            { label: 'Force Close', data: force, backgroundColor: '#94A3B8', borderRadius: 4 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { stacked: true, grid: { display: false } },
+            y: { stacked: true, beginAtZero: true, ticks: { precision: 0 } }
+          },
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
+          }
+        }
+      });
+    }
+
+    function renderCategoryChart(data) {
+      const counts = {};
+      data.forEach(t => {
+        const k = t.cat || 'Lainnya';
+        counts[k] = (counts[k] || 0) + 1;
+      });
+      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      const top5 = sorted.slice(0, 5);
+      const others = sorted.slice(5).reduce((acc, item) => acc + item[1], 0);
+      if (others > 0) top5.push(['Lainnya', others]);
+
+      if (categoryChartInstance) categoryChartInstance.destroy();
+      categoryChartInstance = new Chart(document.getElementById('categoryChart'), {
+        type: 'doughnut',
+        data: {
+          labels: top5.map(i => i[0]),
+          datasets: [{
+            data: top5.map(i => i[1]),
+            backgroundColor: ['#1D4ED8', '#0EA5E9', '#10B981', '#F59E0B', '#6366F1', '#CBD5E1']
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '58%',
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } }
+          }
+        }
+      });
+    }
+
+    function renderCustomerChart(data) {
+      const counts = {};
+      data.forEach(t => {
+        const k = t.cust || 'Unknown';
+        counts[k] = (counts[k] || 0) + 1;
+      });
+      const top8 = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 8);
+
+      if (customerChartInstance) customerChartInstance.destroy();
+      customerChartInstance = new Chart(document.getElementById('customerChart'), {
+        type: 'bar',
+        data: {
+          labels: top8.map(i => i[0]),
+          datasets: [{
+            label: 'Total Tiket',
+            data: top8.map(i => i[1]),
+            backgroundColor: '#0B192C',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { beginAtZero: true, ticks: { precision: 0 } },
+            y: { grid: { display: false }, ticks: { font: { size: 11 } } }
+          },
+          plugins: { legend: { display: false } }
+        }
+      });
+    }
+
+    function renderBacklog() {
+      const openItems = allTickets.filter(t => t.status === 'Open');
+      const container = document.getElementById('backlogList');
+      if (!openItems.length) {
+        container.innerHTML = '<div class="text-sm text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg p-4">Semua tiket telah tuntas!</div>';
+        return;
+      }
+      container.innerHTML = openItems.map(t => `
+        <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="text-xs font-bold text-slate-900">${t.id}</span>
+            <span class="text-[11px] font-semibold text-amber-800">${t.date || t.month}</span>
+          </div>
+          <div class="text-xs font-semibold text-blue-800">${t.cust}</div>
+          <div class="text-xs text-slate-600 mt-0.5">${t.cat} • Disti: ${t.dist}</div>
+          <div class="text-[11px] text-slate-500 mt-1 line-clamp-2">${t.update !== '-' ? t.update : t.issue}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderTable(data) {
+      const tbody = document.getElementById('ticketTableBody');
+      if (!data.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="py-6 text-center text-slate-500">Tidak ada data yang cocok dengan filter.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = data.map(t => `
+        <tr class="hover:bg-slate-50 transition">
+          <td class="py-3 px-3 font-semibold text-slate-900 whitespace-nowrap">${t.id}</td>
+          <td class="py-3 px-3 text-slate-600 whitespace-nowrap">${t.date || t.month}</td>
+          <td class="py-3 px-3 text-slate-800 font-medium">${t.cust}</td>
+          <td class="py-3 px-3 text-slate-600">${t.cat}</td>
+          <td class="py-3 px-3 text-slate-500">${t.dist}</td>
+          <td class="py-3 px-3 whitespace-nowrap">
+            <span class="inline-flex px-2 py-0.5 rounded-full text-[11px] font-semibold ${statusBadgeClass(t.status)}">${t.status}</span>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function buildSlides() {
+      const total = allTickets.length;
+      const solved = allTickets.filter(t => t.status === 'Solved').length;
+      const open = allTickets.filter(t => t.status === 'Open').length;
+      const rate = total ? ((solved / total) * 100).toFixed(1) : '0.0';
+
+      const byMonth = {};
+      const byCust = {};
+      const byCat = {};
+      allTickets.forEach(t => {
+        byMonth[t.month] = (byMonth[t.month] || 0) + 1;
+        byCust[t.cust] = (byCust[t.cust] || 0) + 1;
+        byCat[t.cat] = (byCat[t.cat] || 0) + 1;
+      });
+      const topMonth = Object.entries(byMonth).sort((a,b) => b[1]-a[1])[0] || ['-', 0];
+      const topCust = Object.entries(byCust).sort((a,b) => b[1]-a[1])[0] || ['-', 0];
+      const topCat = Object.entries(byCat).sort((a,b) => b[1]-a[1])[0] || ['-', 0];
+
+      return [
+        {
+          eyebrow: 'SLIDE 1 • EXECUTIVE SUMMARY',
+          title: `${total} Tiket Ditangani`,
+          desc: `Dengan tingkat penyelesaian (Solved Rate) sebesar ${rate}% selama periode Juni hingga Desember 2026.`
+        },
+        {
+          eyebrow: 'SLIDE 2 • PEAK OPERATIONAL MONTH',
+          title: `Bulan Tersibuk: ${topMonth[0]}`,
+          desc: `Mencatat beban kerja tertinggi sebanyak ${topMonth[1]} tiket dalam satu bulan.`
+        },
+        {
+          eyebrow: 'SLIDE 3 • PRIMARY ISSUE CATEGORY',
+          title: `${topCat[0]}`,
+          desc: `Kategori paling dominan dengan ${topCat[1]} tiket (${((topCat[1]/total)*100).toFixed(1)}% dari total beban).`
+        },
+        {
+          eyebrow: 'SLIDE 4 • TOP VIP CUSTOMER',
+          title: `${topCust[0]}`,
+          desc: `Klien dengan frekuensi permintaan layanan tertinggi: ${topCust[1]} tiket selama periode FY 2026.`
+        },
+        {
+          eyebrow: 'SLIDE 5 • YEAR-END FOCUS',
+          title: `${open} Tiket Aktif Tersisa`,
+          desc: `Menargetkan penyelesaian sebelum 31 Desember 2026 untuk menutup tahun dengan performa maksimal.`
+        }
+      ];
+    }
+
+    function renderSlide() {
+      const slides = buildSlides();
+      const s = slides[currentSlide];
+      document.getElementById('slideCounter').textContent = `Slide ${currentSlide + 1} / ${slides.length}`;
+      document.getElementById('slideStage').innerHTML = `
+        <div>
+          <div class="text-xs font-bold tracking-widest text-amber-300 uppercase">${s.eyebrow}</div>
+          <h2 class="text-3xl sm:text-5xl font-extrabold text-white mt-4 leading-tight">${s.title}</h2>
+          <p class="text-base sm:text-xl text-slate-200 mt-5 max-w-2xl leading-relaxed">${s.desc}</p>
+        </div>
+        <div class="pt-8 border-t border-white/15 flex items-center justify-between text-xs text-slate-400">
+          <span>Technoland • Annual IT Maintenance &amp; Support Review FY 2026</span>
+          <span>Interim YTD Snapshot</span>
+        </div>
+      `;
+    }
+
+    // Excel live upload
+    document.getElementById('excelUpload').addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        const wb = XLSX.read(evt.target.result, { type: 'array' });
+        const ws = wb.Sheets[wb.SheetNames[0]];
+        const rows = XLSX.utils.sheet_to_json(ws, { header: 1 });
+        let headerIdx = rows.findIndex(r => r && r.some(c => String(c).trim() === 'Number Case'));
+        if (headerIdx === -1) headerIdx = 2;
+        const headers = rows[headerIdx].map(h => String(h || '').trim());
+        const idx = (name) => headers.findIndex(h => h.toLowerCase().includes(name.toLowerCase()));
+        const iNo = idx('No'), iCat = idx('Category'), iMonth = idx('Periode'), iCase = idx('Number Case'),
+              iDay = idx('Day'), iTgl = idx('Tgl'), iTime = idx('Time'), iCust = idx('Customer'),
+              iDist = idx('Distributor'), iStatus = idx('Status'), iIssue = idx('Detail Issue'), iUpd = idx('Update');
+        const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+        const parsed = [];
+        for (let i = headerIdx + 1; i < rows.length; i++) {
+          const r = rows[i];
+          if (!r || !r[iNo]) continue;
+          let mLabel = '';
+          const pm = r[iMonth];
+          if (pm) {
+            if (typeof pm === 'number') {
+              const d = XLSX.SSF.parse_date_code(pm);
+              if (d) mLabel = months[d.m - 1];
+            } else {
+              const d = new Date(pm);
+              if (!isNaN(d)) mLabel = months[d.getMonth()];
+            }
+          }
+          let tglStr = String(r[iTgl] || '');
+          if (typeof r[iTgl] === 'number') {
+            const d = XLSX.SSF.parse_date_code(r[iTgl]);
+            if (d) tglStr = `${d.y}-${String(d.m).padStart(2,'0')}-${String(d.d).padStart(2,'0')}`;
+          }
+          parsed.push({
+            id: String(r[iCase] || '').trim(),
+            cat: String(r[iCat] || '').trim(),
+            month: mLabel || 'Dec',
+            day: String(r[iDay] || '').trim(),
+            date: tglStr,
+            time: String(r[iTime] || '').trim().slice(0,5),
+            cust: String(r[iCust] || '').trim(),
+            dist: String(r[iDist] || '-').trim(),
+            status: String(r[iStatus] || '').trim(),
+            issue: String(r[iIssue] || '-').trim(),
+            update: String(r[iUpd] || '-').trim()
+          });
+        }
+        if (parsed.length) {
+          allTickets = parsed;
+          renderAll();
+          alert(`Berhasil memuat ulang ${parsed.length} tiket dari file Excel terbaru!`);
+        }
+      };
+      reader.readAsArrayBuffer(file);
+    });
+
+    document.getElementById('statusFilter').addEventListener('change', renderAll);
+    document.getElementById('searchInput').addEventListener('input', renderAll);
+
+    document.getElementById('toggleSlideBtn').addEventListener('click', () => {
+      document.getElementById('dashboardView').classList.add('hidden');
+      document.getElementById('slideDeckView').classList.remove('hidden');
+      currentSlide = 0;
+      renderSlide();
+    });
+    document.getElementById('backToDashboard').addEventListener('click', () => {
+      document.getElementById('slideDeckView').classList.add('hidden');
+      document.getElementById('dashboardView').classList.remove('hidden');
+    });
+    document.getElementById('prevSlide').addEventListener('click', () => {
+      const total = buildSlides().length;
+      currentSlide = (currentSlide - 1 + total) % total;
+      renderSlide();
+    });
+    document.getElementById('nextSlide').addEventListener('click', () => {
+      const total = buildSlides().length;
+      currentSlide = (currentSlide + 1) % total;
+      renderSlide();
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>
