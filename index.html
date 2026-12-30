@@ -51,28 +51,37 @@
 <body class="min-h-screen pb-20">
 
   <!-- TOP EXECUTIVE BAR -->
- <header class="w-full">
+<header class="w-full">
   <div class="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-        
-        <!-- Brand / Title -->
-        <div class="flex items-center gap-3 min-w-0">
-          <img src="./Logo-Technoland-1.png" alt="Technoland Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
-          <div id="logoFallback" style="display:none;" class="h-10 w-10 rounded-xl bg-[#0B192C] text-white items-center justify-center font-extrabold text-sm shrink-0">
-            TL
-          </div>
-       <!-- Kiri: Logo + Judul -->
+    
+    <!-- Kiri: Logo + Judul -->
     <div class="flex items-center gap-3 md:gap-4 min-w-0">
-      <img src="logo-kamu.png" alt="Technoland" class="h-10 md:h-12 w-auto shrink-0" />
+      <img
+        src="./Logo-Technoland-1.png"
+        alt="Technoland Logo"
+        class="h-10 sm:h-11 md:h-12 w-auto object-contain shrink-0"
+        onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';"
+      >
+      <div
+        id="logoFallback"
+        style="display:none;"
+        class="h-10 w-10 rounded-xl bg-[#0B192C] text-white items-center justify-center font-extrabold text-sm shrink-0"
+      >
+        TL
+      </div>
       <h1 class="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 leading-tight">
         Annual IT Maintenance &amp; Support Review — <span class="text-blue-600">FY 2026</span>
       </h1>
     </div>
-<!-- Kanan: Filter & Tombol -->
+
+    <!-- Kanan: Filter & Tombol (pindahkan <select> dan <button> asli ke sini) -->
     <div class="flex flex-col sm:flex-row sm:flex-wrap md:flex-nowrap items-stretch sm:items-center gap-2 shrink-0">
-      <!-- Status dropdown, Update .xlsx, Slide Deck, Export PDF -->
+      <!-- Paste <select> Status, tombol Update .xlsx, Slide Deck, Export PDF di sini -->
     </div>
+
+  </div>
           
-        </div>
+      
 
         <!-- Controls (Responsive 2-col grid on mobile) -->
         <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
