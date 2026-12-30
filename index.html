@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Maintenance &amp; Support Review — FY 2026 | Technoland</title>
+
+  <!-- Open Graph / WhatsApp Preview Meta Tags -->
+  <meta property="og:title" content="IT Maintenance &amp; Support Review — FY 2026" />
+  <meta property="og:description" content="Interim YTD Report per 23 Des 2026: 67 Tiket | 89.6% Solved (60 tuntas) | 2 Open." />
+  <meta property="og:image" content="https://novialdy.github.io/dashboard-report-open_ticket/Logo-Technoland-1.png" />
+  <meta property="og:url" content="https://novialdy.github.io/dashboard-report-open_ticket/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IT Maintenance &amp; Support Review — FY 2026" />
+  <meta name="twitter:description" content="Laporan kinerja IT Support &amp; Maintenance Technoland periode Juni – Desember 2026." />
+  <meta name="twitter:image" content="https://novialdy.github.io/dashboard-report-open_ticket/Logo-Technoland-1.png" />
+
+  <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=aNKOpsb3VOpOywN3a8EZRQXdP6koQYMV_RWsypTf6B2U8Ql83l6jWnYoT1spUekr7RylKGuWVNoH4YjTxOt_r88LrSFT-vbY6AQj1a57LmzoOfYgieCVnf8uKqoZ7e3liqlc2HhAsAti14kgNg74Sh3xc77ZtGGpkM1nEha-h6Qzi1LOUit5vmzPvT0-bcnnFo13EMycvLrVjvsbHEbazhk2UEwv4GnYZrZXnNQVLjtB_DfBlcU7LdLMBkxDTPkDX1lJV8_PNT7_koCM0MkXvvXk-vlXOgBd_gBnJIIKXtKh8IULurTM-1SNDTYe5DCf" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F4F6F9;
+      color: #0F172A;
+      margin: 0;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .navy-card {
+      background: linear-gradient(135deg, #0B192C 0%, #152C4A 100%);
+      color: #FFFFFF;
+      border-radius: 14px;
+    }
+    .slide-hidden { display: none !important; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #FFFFFF !important; }
+      .card { box-shadow: none !important; border: 1px solid #CBD5E1 !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-20">
+
+  <!-- TOP EXECUTIVE BAR -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        
+        <!-- Brand / Title -->
+        <div class="flex items-center gap-3 min-w-0">
+          <img
+            src="./Logo-Technoland-1.png"
+            alt="Technoland Logo"
+            class="h-10 sm:h-11 w-auto object-contain shrink-0"
+            onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';"
+          />
+          <div id="logoFallback" style="display:none;" class="h-10 w-10 rounded-xl bg-[#0B192C] text-white items-center justify-center font-extrabold text-sm shrink-0">
+            TL
+          </div>
+          <div class="h-8 w-px bg-slate-200 hidden sm:block"></div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 mb-0.5">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                INTERIM / YTD • CUTOFF: 23 DES 2026
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-blue-50 text-blue-700 border border-blue-200">
+                8 Hari Tersisa di FY 2026
+              </span>
+            </div>
+            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 leading-snug break-words">
+              Annual IT Maintenance &amp; Support Review <span class="text-blue-700">— FY 2026</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- Controls (Responsive 2-col grid on mobile) -->
+        <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
+          <select id="statusFilter" class="col-span-2 sm:col-span-1 px-3 py-2 text-xs sm:text-sm font-medium bg-slate-50 border border-slate-300 rounded-lg text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-600">
+            <option value="ALL">Status: Semua Tiket</option>
+            <option value="Solved">Status: Solved</option>
+            <option value="Open">Status: Active / Open</option>
+            <option value="Force Close">Status: Force Close</option>
+          </select>
+
+          <label class="cursor-pointer inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+            </svg>
+            <span>Update .xlsx</span>
+            <input id="excelUpload" type="file" accept=".xlsx,.xls,.csv" class="hidden" />
+          </label>
+
+          <button id="toggleSlideBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-white bg-[#0B192C] hover:bg-slate-800 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5" />
+            </svg>
+            <span id="toggleSlideLabel">Slide Deck</span>
+          </button>
+
+          <button onclick="window.print()" type="button" class="col-span-2 sm:col-span-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Export PDF</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN DASHBOARD VIEW -->
+  <main id="dashboardView" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+    
+    <!-- EXECUTIVE BANNER -->
+    <section class="navy-card p-5 sm:p-7">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+        <div class="space-y-2 max-w-3xl">
+          <div class="text-xs font-bold tracking-wider uppercase text-amber-300 flex items-center gap-1.5">
+            <span>●</span> YEAR-TO-DATE (YTD) OPERATIONAL PROGRESS • 10 JUNI – 23 DESEMBER 2026
+          </div>
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+            Laporan ini menyajikan posisi kinerja <strong>Interim (Belum Final Akhir Tahun)</strong> per tanggal <strong>23 Desember 2026</strong> berdasarkan data terbaru <code class="text-emerald-300 font-semibold">Note History Ticket Maintanance</code>. Seluruh grafik dan tabel otomatis menyesuaikan jika Anda mengunggah file Excel terbaru melalui tombol <strong>Update .xlsx</strong>.
+          </p>
+        </div>
+        <div class="bg-white/10 border border-white/15 rounded-xl p-4 shrink-0 min-w-[210px]">
+          <div class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold">Data Scope &amp; Target</div>
+          <div id="bannerTotal" class="text-2xl font-extrabold text-white mt-1">67 Tiket</div>
+          <div id="bannerProjection" class="text-xs text-emerald-300 mt-1">Proyeksi Final: 92.5% Solved</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPLOAD NOTICE (ONLY SHOWN AFTER EXCEL UPLOAD) -->
+    <div id="dataNotice" class="hidden card p-3.5 border-blue-200 bg-blue-50 text-blue-900 text-xs sm:text-sm flex flex-wrap items-center justify-between gap-2">
+      <span id="dataNoticeText">Data berhasil diperbarui dari file Excel.</span>
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" onclick="downloadUpdatedHtml()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          <span>Download index.html Terbaru</span>
+        </button>
+        <button type="button" onclick="resetDefaultData()" class="px-2.5 py-1.5 rounded-md bg-white border border-blue-200 text-blue-700 font-semibold hover:bg-blue-100">Reset Default</button>
+      </div>
+    </div>
+
+    <!-- KPI CARDS -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Total Tiket</div>
+        <div id="kpiTotal" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">67</div>
+        <div class="text-xs text-slate-500 mt-1">Periode Jun – Des 2026</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-emerald-700 uppercase tracking-wide">Solved Rate</div>
+        <div id="kpiSolvedRate" class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-2">89.6%</div>
+        <div id="kpiSolvedCount" class="text-xs text-slate-500 mt-1">60 tiket tuntas</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-amber-700 uppercase tracking-wide">Active / Open</div>
+        <div id="kpiOpenCount" class="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-2">2</div>
+        <div class="text-xs text-slate-500 mt-1">Perlu follow-up tutup buku</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Force Close</div>
+        <div id="kpiForceCount" class="text-2xl sm:text-3xl font-extrabold text-slate-700 mt-2">5</div>
+        <div class="text-xs text-slate-500 mt-1">Kendala garansi / klien</div>
+      </div>
+    </section>
+
+    <!-- CHARTS ROW 1 -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="card p-5 lg:col-span-2">
+        <div class="mb-4">
+          <h2 class="text-base font-bold text-slate-900">Tren Volume Tiket Bulanan</h2>
+          <p class="text-xs text-slate-500">Distribusi status Solved, Open, dan Force Close (Jun – Des 2026)</p>
+        </div>
+        <div class="h-64 sm:h-72 relative">
+          <canvas id="monthlyChart"></canvas>
+          <p id="monthlyChartFallback" class="hidden text-xs text-slate-500 mt-2">Grafik sedang dimuat...</p>
+        </div>
+      </div>
+
+      <div class="card p-5">
+        <h2 class="text-base font-bold text-slate-900">Top Kategori Masalah</h2>
+        <p class="text-xs text-slate-500 mb-4">Proporsi isu utama IT Support</p>
+        <div class="h-64 sm:h-72 relative">
+          <canvas id="categoryChart"></canvas>
+          <p id="categoryChartFallback" class="hidden text-xs text-slate-500 mt-2">Grafik sedang dimuat...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS ROW 2 -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="card p-5">
+        <h2 class="text-base font-bold text-slate-900">Top 8 Customer / Klien</h2>
+        <p class="text-xs text-slate-500 mb-4">Berdasarkan total permintaan tiket maintenance</p>
+        <div class="h-72 relative">
+          <canvas id="customerChart"></canvas>
+          <p id="customerChartFallback" class="hidden text-xs text-slate-500 mt-2">Grafik sedang dimuat...</p>
+        </div>
+      </div>
+
+      <div class="card p-5 flex flex-col">
+        <div class="flex items-center justify-between mb-3 gap-2">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">Active / Open Backlog Watchlist</h2>
+            <p class="text-xs text-slate-500">Daftar tiket berjalan yang ditargetkan selesai sebelum 31 Des 2026</p>
+          </div>
+          <span id="backlogBadge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 shrink-0">2 Open</span>
+        </div>
+        <div id="backlogList" class="space-y-3 overflow-y-auto max-h-72 pr-1"></div>
+      </div>
+    </section>
+
+    <!-- DETAIL TABLE (AUTO-POPULATED AFTER EXCEL UPLOAD) -->
+    <section class="card p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+        <div>
+          <h2 class="text-base font-bold text-slate-900">Detail Riwayat Tiket</h2>
+          <p id="tableSubtitle" class="text-xs text-slate-500">Menampilkan ringkasan aktif. Unggah file <strong>.xlsx</strong> untuk menampilkan seluruh 67+ baris detail tiket.</p>
+        </div>
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Cari Case ID, klien, atau kategori..."
+          class="w-full sm:w-64 px-3 py-2 text-xs sm:text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+        />
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-slate-200 text-slate-500 uppercase text-[11px] tracking-wider">
+              <th class="py-2.5 pr-4 font-semibold">Case ID</th>
+              <th class="py-2.5 pr-4 font-semibold">Kategori</th>
+              <th class="py-2.5 pr-4 font-semibold">Bulan</th>
+              <th class="py-2.5 pr-4 font-semibold">Customer / User</th>
+              <th class="py-2.5 pr-4 font-semibold">Status</th>
+              <th class="py-2.5 font-semibold">Detail / Update</th>
+            </tr>
+          </thead>
+          <tbody id="ticketTableBody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- SLIDE DECK MODE (WRAPPED VIEW) -->
+  <section id="slideView" class="slide-hidden max-w-4xl mx-auto px-4 sm:px-6 pt-8">
+    <div class="navy-card p-6 sm:p-10 min-h-[380px] flex flex-col justify-between shadow-lg">
+      <div class="flex items-center justify-between text-xs uppercase tracking-wider text-slate-300">
+        <span>Executive Wrapped — FY 2026</span>
+        <span id="slideCounter">Slide 1 / 4</span>
+      </div>
+      <div id="slideContent" class="my-8 space-y-4"></div>
+      <div class="flex items-center justify-between gap-3 pt-4 border-t border-white/15">
+        <button type="button" onclick="changeSlide(-1)" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-sm font-semibold text-white transition">← Sebelumnya</button>
+        <button type="button" onclick="toggleSlideMode()" class="px-4 py-2 rounded-lg bg-white text-[#0B192C] hover:bg-slate-100 text-sm font-bold transition">Kembali ke Dashboard</button>
+        <button type="button" onclick="changeSlide(1)" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-sm font-semibold text-white transition">Berikutnya →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFE INLINE SCRIPT -->
+  <script id="appScript">
+    const DEFAULT_SUMMARY = /*__DEFAULT_SUMMARY__*/{
+      total: 67,
+      solved: 60,
+      open: 2,
+      forceClose: 5,
+      projectedSolvedRate: 92.5,
+      monthlyLabels: ['Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'],
+      monthlySolved: [6, 8, 9, 10, 9, 10, 8],
+      monthlyOpen: [0, 0, 0, 1, 0, 0, 1],
+      monthlyForce: [0, 1, 1, 1, 1, 1, 0],
+      categories: [
+        { name: 'Hardware', count: 19 },
+        { name: 'MS Office 365', count: 15 },
+        { name: 'Network / WatchGuard', count: 12 },
+        { name: 'Email / Server', count: 9 },
+        { name: 'Printer / Peripheral', count: 7 },
+        { name: 'Lainnya', count: 5 }
+      ],
+      customers: [
+        { name: 'PT. Sumber Alfaria Trijaya, Tbk', count: 12 },
+        { name: 'PT. Asuransi Umum Mega', count: 9 },
+        { name: 'PT. Studio Rancang Ubran Plus', count: 7 },
+        { name: 'Klien Korporat A', count: 6 },
+        { name: 'Klien Korporat B', count: 5 },
+        { name: 'Klien Korporat C', count: 4 },
+        { name: 'Klien Korporat D', count: 4 },
+        { name: 'Klien Lainnya', count: 20 }
+      ],
+      backlog: [
+        {
+          id: 'CASE 2026-09-010',
+          category: 'Hardware-Heatsink',
+          month: 'Sep 2026',
+          customer: 'PT. Studio Rancang Ubran Plus',
+          status: 'Open',
+          info: 'Menunggu penyelesaian / tindak lanjut komponen heatsink.'
+        },
+        {
+          id: 'CASE 2026-12-004',
+          category: 'Aktivasi-MS Office 365',
+          month: 'Des 2026',
+          customer: 'PT. Sumber Alfaria Trijaya, Tbk',
+          status: 'Open',
+          info: 'Proses aktivasi lisensi MS Office 365.'
+        }
+      ],
+      sampleTickets: [
+        {
+          id: 'CASE 2026-09-010',
+          category: 'Hardware-Heatsink',
+          month: 'Sep 2026',
+          customer: 'PT. Studio Rancang Ubran Plus',
+          status: 'Open',
+          info: 'Tindak lanjut komponen heatsink.'
+        },
+        {
+          id: 'CASE 2026-12-001',
+          category: 'WatchGuard',
+          month: 'Des 2026',
+          customer: 'PT. Asuransi Umum Mega',
+          status: 'Solved',
+          info: 'Konfigurasi & pengecekan WatchGuard selesai.'
+        },
+        {
+          id: 'CASE 2026-12-003',
+          category: 'Aktivasi-MS Office 365',
+          month: 'Des 2026',
+          customer: 'PT. Sumber Alfaria Trijaya, Tbk',
+          status: 'Solved',
+          info: 'Aktivasi MS Office 365 tuntas.'
+        },
+        {
+          id: 'CASE 2026-12-004',
+          category: 'Aktivasi-MS Office 365',
+          month: 'Des 2026',
+          customer: 'PT. Sumber Alfaria Trijaya, Tbk',
+          status: 'Open',
+          info: 'Proses aktivasi lisensi MS Office 365.'
+        }
+      ]
+    }/*__END_DEFAULT_SUMMARY__*/;
+
+    let activeTickets = [...(DEFAULT_SUMMARY.sampleTickets || [])];
+    let usingCustomExcel = false;
+    let currentSlide = 0;
+    let monthlyChartInstance = null;
+    let categoryChartInstance = null;
+    let customerChartInstance = null;
+
+    // Helper: cari nilai kolom tanpa peduli huruf besar/kecil atau spasi berlebih
+    function getField(row, candidates, fallback = '') {
+      const keys = Object.keys(row);
+      for (const c of candidates) {
+        const target = c.toLowerCase().replace(/[^a-z0-9]/g, '');
+        const found = keys.find(k => k.toLowerCase().replace(/[^a-z0-9]/g, '') === target);
+        if (found && String(row[found]).trim() !== '') {
+          return String(row[found]).trim();
+        }
+      }
+      return fallback;
+    }
+
+    // Urutan bulan agar grafik Tren Volume Bulanan tidak acak
+    const MONTH_ORDER = ['jan', 'feb', 'mar', 'apr', 'mei', 'may', 'jun', 'jul', 'agu', 'aug', 'sep', 'okt', 'oct', 'nov', 'des', 'dec'];
+    function monthSortValue(label) {
+      const s = String(label || '').toLowerCase();
+      const idx = MONTH_ORDER.findIndex(m => s.includes(m));
+      return idx === -1 ? 99 : idx;
+    }
+
+    // Konversi angka serial tanggal Excel (mis. 46174) menjadi nama bulan (Jun 2026)
+    function formatMonth(val) {
+      if (val === '' || val === null || val === undefined) return 'Lainnya';
+      const num = Number(val);
+      if (!isNaN(num) && num > 40000 && num < 60000) {
+        const date = new Date(Math.round((num - 25569) * 86400 * 1000));
+        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+        return `${months[date.getUTCMonth()]} ${date.getUTCFullYear()}`;
+      }
+      return String(val).trim();
+    }
+
+    function normalizeStatus(val) {
+      const s = String(val || '').trim().toLowerCase();
+      if (s.includes('force')) return 'Force Close';
+      if (s.includes('open') || s.includes('progress') || s.includes('active')) return 'Open';
+      return 'Solved';
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function getStatusBadge(status) {
+      if (status === 'Solved') {
+        return '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span>';
+      }
+      if (status === 'Open') {
+        return '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-800">Open</span>';
+      }
+      return '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-700">Force Close</span>';
+    }
+
+    function renderKPIs(summary) {
+      const solvedRate = summary.total > 0 ? ((summary.solved / summary.total) * 100).toFixed(1) : '0.0';
+      const projRate = summary.total > 0 ? (((summary.solved + summary.open) / summary.total) * 100).toFixed(1) : '0.0';
+      document.getElementById('bannerTotal').textContent = summary.total + ' Tiket';
+      document.getElementById('bannerProjection').textContent = 'Proyeksi Final: ' + projRate + '% Solved';
+      document.getElementById('kpiTotal').textContent = summary.total;
+      document.getElementById('kpiSolvedRate').textContent = solvedRate + '%';
+      document.getElementById('kpiSolvedCount').textContent = summary.solved + ' tiket tuntas';
+      document.getElementById('kpiOpenCount').textContent = summary.open;
+      document.getElementById('kpiForceCount').textContent = summary.forceClose;
+      document.getElementById('backlogBadge').textContent = summary.open + ' Open';
+    }
+
+    function renderBacklog(list) {
+      const container = document.getElementById('backlogList');
+      if (!list.length) {
+        container.innerHTML = '<div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium">Tidak ada tiket Open pada filter ini.</div>';
+        return;
+      }
+      container.innerHTML = list.map(t => `
+        <div class="p-3.5 rounded-xl border border-amber-200 bg-amber-50/50 space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-slate-900">${escapeHtml(t.id)}</span>
+            ${getStatusBadge(t.status)}
+          </div>
+          <div class="text-sm font-semibold text-slate-800">${escapeHtml(t.category)}</div>
+          <div class="text-xs text-slate-600">${escapeHtml(t.customer)} • ${escapeHtml(t.month)}</div>
+          ${t.info ? `<div class="text-xs text-slate-500 pt-1">${escapeHtml(t.info)}</div>` : ''}
+        </div>
+      `).join('');
+    }
+
+    function renderTable() {
+      const statusFilter = document.getElementById('statusFilter').value;
+      const query = document.getElementById('searchInput').value.trim().toLowerCase();
+      const filtered = activeTickets.filter(t => {
+        const matchStatus = statusFilter === 'ALL' || t.status === statusFilter;
+        const text = `${t.id} ${t.category} ${t.month} ${t.customer} ${t.status} ${t.info}`.toLowerCase();
+        return matchStatus && (!query || text.includes(query));
+      });
+
+      const tbody = document.getElementById('ticketTableBody');
+      if (!filtered.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="py-6 text-center text-slate-500">Tidak ada tiket yang cocok dengan filter.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = filtered.map(t => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">${escapeHtml(t.id)}</td>
+          <td class="py-2.5 pr-4 text-slate-700">${escapeHtml(t.category)}</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">${escapeHtml(t.month)}</td>
+          <td class="py-2.5 pr-4 text-slate-700">${escapeHtml(t.customer)}</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap">${getStatusBadge(t.status)}</td>
+          <td class="py-2.5 text-slate-600 max-w-xs">${escapeHtml(t.info || '-')}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderCharts(summary) {
+      if (typeof Chart === 'undefined') {
+        ['monthlyChartFallback', 'categoryChartFallback', 'customerChartFallback'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) {
+            el.textContent = 'Grafik membutuhkan koneksi CDN Chart.js. Data KPI dan daftar tiket tetap tampil.';
+            el.classList.remove('hidden');
+          }
+        });
+        return;
+      }
+
+      if (monthlyChartInstance) monthlyChartInstance.destroy();
+      if (categoryChartInstance) categoryChartInstance.destroy();
+      if (customerChartInstance) customerChartInstance.destroy();
+
+      ['monthlyChartFallback', 'categoryChartFallback', 'customerChartFallback'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+
+      monthlyChartInstance = new Chart(document.getElementById('monthlyChart'), {
+        type: 'bar',
+        data: {
+          labels: summary.monthlyLabels,
+          datasets: [
+            { label: 'Solved', data: summary.monthlySolved, backgroundColor: '#10B981', borderRadius: 6 },
+            { label: 'Open', data: summary.monthlyOpen, backgroundColor: '#F59E0B', borderRadius: 6 },
+            { label: 'Force Close', data: summary.monthlyForce, backgroundColor: '#64748B', borderRadius: 6 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } },
+          plugins: { legend: { position: 'bottom' } }
+        }
+      });
+
+      categoryChartInstance = new Chart(document.getElementById('categoryChart'), {
+        type: 'doughnut',
+        data: {
+          labels: summary.categories.map(c => c.name),
+          datasets: [{
+            data: summary.categories.map(c => c.count),
+            backgroundColor: ['#0B192C', '#2563EB', '#0EA5E9', '#10B981', '#F59E0B', '#94A3B8'],
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } } }
+        }
+      });
+
+      customerChartInstance = new Chart(document.getElementById('customerChart'), {
+        type: 'bar',
+        data: {
+          labels: summary.customers.map(c => c.name),
+          datasets: [{
+            label: 'Jumlah Tiket',
+            data: summary.customers.map(c => c.count),
+            backgroundColor: '#2563EB',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { x: { beginAtZero: true } }
+        }
+      });
+    }
+
+    function buildSummaryFromTickets(tickets) {
+      const solved = tickets.filter(t => t.status === 'Solved').length;
+      const open = tickets.filter(t => t.status === 'Open').length;
+      const forceClose = tickets.filter(t => t.status === 'Force Close').length;
+
+      const monthMap = {};
+      const catMap = {};
+      const custMap = {};
+
+      tickets.forEach(t => {
+        const m = t.month || 'Lainnya';
+        if (!monthMap[m]) monthMap[m] = { Solved: 0, Open: 0, 'Force Close': 0 };
+        monthMap[m][t.status] = (monthMap[m][t.status] || 0) + 1;
+
+        const c = t.category || 'Lainnya';
+        catMap[c] = (catMap[c] || 0) + 1;
+
+        const cu = t.customer || 'Tidak Diketahui';
+        custMap[cu] = (custMap[cu] || 0) + 1;
+      });
+
+      const monthlyLabels = Object.keys(monthMap).sort((a, b) => monthSortValue(a) - monthSortValue(b));
+      return {
+        total: tickets.length,
+        solved,
+        open,
+        forceClose,
+        projectedSolvedRate: tickets.length > 0 ? Number((((solved + open) / tickets.length) * 100).toFixed(1)) : 0,
+        monthlyLabels,
+        monthlySolved: monthlyLabels.map(m => monthMap[m].Solved || 0),
+        monthlyOpen: monthlyLabels.map(m => monthMap[m].Open || 0),
+        monthlyForce: monthlyLabels.map(m => monthMap[m]['Force Close'] || 0),
+        categories: Object.entries(catMap).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([name, count]) => ({ name, count })),
+        customers: Object.entries(custMap).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([name, count]) => ({ name, count })),
+        backlog: tickets.filter(t => t.status === 'Open'),
+        sampleTickets: tickets
+      };
+    }
+
+    function getCurrentSummary() {
+      return usingCustomExcel ? buildSummaryFromTickets(activeTickets) : DEFAULT_SUMMARY;
+    }
+
+    function renderSlides() {
+      const s = getCurrentSummary();
+      const solvedRate = s.total > 0 ? ((s.solved / s.total) * 100).toFixed(1) : '0.0';
+      const projRate = s.total > 0 ? (((s.solved + s.open) / s.total) * 100).toFixed(1) : '0.0';
+      const topCat = s.categories[0] ? s.categories[0].name : '-';
+      const topCust = s.customers[0] ? s.customers[0].name : '-';
+
+      const slides = [
+        `<div class="text-amber-300 text-xs font-bold uppercase tracking-wider">FY 2026 Overview</div>
+         <h2 class="text-3xl sm:text-5xl font-extrabold">${s.total} Tiket Ditangani</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">Rekap kinerja IT Maintenance &amp; Support Technoland periode Juni – Desember 2026.</p>`,
+        `<div class="text-emerald-300 text-xs font-bold uppercase tracking-wider">Penyelesaian Tiket</div>
+         <h2 class="text-3xl sm:text-5xl font-extrabold">${solvedRate}% Solved</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">${s.solved} tiket tuntas, ${s.open} tiket Open berjalan, dan ${s.forceClose} Force Close. Proyeksi akhir tahun: <strong>${projRate}%</strong>.</p>`,
+        `<div class="text-blue-300 text-xs font-bold uppercase tracking-wider">Fokus Masalah &amp; Klien</div>
+         <h2 class="text-2xl sm:text-4xl font-extrabold">${escapeHtml(topCat)}</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">Kategori paling sering muncul, dengan klien terbanyak berasal dari <strong>${escapeHtml(topCust)}</strong>.</p>`,
+        `<div class="text-amber-300 text-xs font-bold uppercase tracking-wider">Tindak Lanjut Tutup Buku</div>
+         <h2 class="text-3xl sm:text-5xl font-extrabold">${s.open} Active Backlog</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">Prioritaskan penyelesaian tiket Open sebelum 31 Desember 2026 untuk mencapai target performa maksimal.</p>`
+      ];
+
+      document.getElementById('slideCounter').textContent = `Slide ${currentSlide + 1} / ${slides.length}`;
+      document.getElementById('slideContent').innerHTML = slides[currentSlide];
+    }
+
+    function toggleSlideMode() {
+      const dash = document.getElementById('dashboardView');
+      const slide = document.getElementById('slideView');
+      const label = document.getElementById('toggleSlideLabel');
+      const isShowingSlide = !slide.classList.contains('slide-hidden');
+      if (isShowingSlide) {
+        slide.classList.add('slide-hidden');
+        dash.classList.remove('slide-hidden');
+        label.textContent = 'Slide Deck';
+      } else {
+        dash.classList.add('slide-hidden');
+        slide.classList.remove('slide-hidden');
+        label.textContent = 'Dashboard';
+        renderSlides();
+      }
+    }
+
+    function changeSlide(delta) {
+      currentSlide = (currentSlide + delta + 4) % 4;
+      renderSlides();
+    }
+
+    function resetDefaultData() {
+      usingCustomExcel = false;
+      activeTickets = [...(DEFAULT_SUMMARY.sampleTickets || [])];
+      document.getElementById('dataNotice').classList.add('hidden');
+      document.getElementById('tableSubtitle').innerHTML = 'Menampilkan ringkasan aktif. Unggah file <strong>.xlsx</strong> untuk menampilkan seluruh 67+ baris detail tiket.';
+      renderAll();
+    }
+
+    // Download file index.html baru dengan data hasil upload Excel sudah tertanam permanen
+    function downloadUpdatedHtml() {
+      const updatedSummary = buildSummaryFromTickets(activeTickets);
+      const clone = document.documentElement.cloneNode(true);
+
+      // Sembunyikan banner upload notice pada file yang diunduh
+      const noticeEl = clone.querySelector('#dataNotice');
+      if (noticeEl) noticeEl.classList.add('hidden');
+
+      // Perbarui meta description untuk preview WhatsApp
+      const solvedRate = updatedSummary.total > 0 ? ((updatedSummary.solved / updatedSummary.total) * 100).toFixed(1) : '0.0';
+      const ogDesc = clone.querySelector('meta[property="og:description"]');
+      if (ogDesc) {
+        ogDesc.setAttribute('content', `Interim YTD Report FY 2026: ${updatedSummary.total} Tiket | ${solvedRate}% Solved (${updatedSummary.solved} tuntas) | ${updatedSummary.open} Open.`);
+      }
+
+      // Tanamkan data baru menggantikan DEFAULT_SUMMARY
+      const scriptEl = clone.querySelector('#appScript');
+      if (scriptEl) {
+        const regex = /\/\*__DEFAULT_SUMMARY__\*\/[\s\S]*?\/\*__END_DEFAULT_SUMMARY__\*\//;
+        const replacement = `/*__DEFAULT_SUMMARY__*/${JSON.stringify(updatedSummary)}/*__END_DEFAULT_SUMMARY__*/`;
+        scriptEl.textContent = scriptEl.textContent.replace(regex, replacement);
+      }
+
+      const finalHtml = '<!DOCTYPE html>\n' + clone.outerHTML;
+      const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function renderAll() {
+      const summary = getCurrentSummary();
+      renderKPIs(summary);
+      renderBacklog(summary.backlog);
+      renderTable();
+      renderCharts(summary);
+      renderSlides();
+    }
+
+    function initApp() {
+      document.getElementById('toggleSlideBtn').addEventListener('click', toggleSlideMode);
+      document.getElementById('statusFilter').addEventListener('change', renderTable);
+      document.getElementById('searchInput').addEventListener('input', renderTable);
+
+      document.getElementById('excelUpload').addEventListener('change', function (e) {
+        const file = e.target.files[0];
+        if (!file) return;
+        if (typeof XLSX === 'undefined') {
+          alert('Library Excel (SheetJS) belum selesai dimuat. Pastikan koneksi internet aktif.');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = function (evt) {
+          try {
+            const wb = XLSX.read(new Uint8Array(evt.target.result), { type: 'array' });
+            const sheet = wb.Sheets[wb.SheetNames[0]];
+            // Header Excel berada di baris ke-3 (index 2 pada SheetJS)
+            const rows = XLSX.utils.sheet_to_json(sheet, { range: 2, defval: '' })
+              .filter(r => {
+                const noVal = getField(r, ['No.', 'No', 'Nomor'], '');
+                const idVal = getField(r, ['Number Case', 'Case ID', 'No Case', 'Ticket ID', 'ID'], '');
+                return noVal !== '' || idVal !== '';
+              });
+
+            if (!rows.length) {
+              alert('File Excel kosong atau header tidak ditemukan di baris ke-3.');
+              return;
+            }
+
+            activeTickets = rows.map((r, i) => ({
+              id: getField(r, ['Number Case', 'Case ID', 'No Case', 'Ticket ID', 'ID'], `CASE-${i + 1}`),
+              category: getField(r, ['Ticket Category', 'Category', 'Kategori'], 'Lainnya'),
+              month: formatMonth(getField(r, ['Periode Month', 'Month', 'Bulan', 'Periode'], 'Lainnya')),
+              customer: getField(r, ['Customer/user', 'Customer / User', 'Customer', 'User', 'Client', 'Klien'], 'Tidak Diketahui'),
+              status: normalizeStatus(getField(r, ['Status', 'Status Ticket', 'Ticket Status'], '')),
+              info: getField(r, ['Update Info', 'Detail Issue', 'Detail / Update', 'Detail', 'Update', 'Keterangan', 'Notes'], '')
+            }));
+
+            usingCustomExcel = true;
+            document.getElementById('statusFilter').value = 'ALL';
+            document.getElementById('searchInput').value = '';
+            document.getElementById('dataNoticeText').textContent = `Data diperbarui dari "${file.name}" (${activeTickets.length} baris tiket).`;
+            document.getElementById('dataNotice').classList.remove('hidden');
+            document.getElementById('tableSubtitle').textContent = `Menampilkan seluruh ${activeTickets.length} tiket dari file Excel yang baru diunggah.`;
+            renderAll();
+          } catch (err) {
+            alert('Gagal membaca file Excel: ' + err.message);
+          }
+        };
+        reader.readAsArrayBuffer(file);
+        e.target.value = ''; // reset input agar bisa upload file yang sama ulang
+      });
+
+      // Render pertama kali segera agar tidak blank di HP
+      renderAll();
+
+      // Coba render ulang grafik setelah CDN defer selesai dimuat
+      window.addEventListener('load', () => {
+        renderCharts(getCurrentSummary());
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
+</body>
+</html>
