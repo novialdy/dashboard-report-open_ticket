@@ -1,0 +1,41 @@
+name: Update Dashboard from Excel
+
+on:
+  push:
+    paths:
+      - "data/*.xlsx"
+      - "scripts/update_dashboard.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install openpyxl pandas
+
+      - name: Update index.html from Excel
+        run: python scripts/update_dashboard.py
+
+      - name: Commit and push updated index.html
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if git diff --staged --quiet; then
+            echo "No changes to index.html"
+          else
+            git commit -m "chore: update dashboard data from Excel"
+            git push
+          fi
