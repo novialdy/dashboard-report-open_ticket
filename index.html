@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Maintenance &amp; Support Review — FY 2026 | Technoland</title>
+
+  <!-- Open Graph / WhatsApp Preview Meta Tags -->
+  <meta property="og:title" content="IT Maintenance &amp; Support Review — FY 2026">
+  <meta property="og:description" content="Interim YTD Report FY 2026: 68 Tiket | 91.2% Solved (62 tuntas) | 1 Open.">
+  <meta property="og:image" content="https://novialdy.github.io/dashboard-report-open_ticket/Logo-Technoland-1.png">
+  <meta property="og:url" content="https://novialdy.github.io/dashboard-report-open_ticket/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IT Maintenance &amp; Support Review — FY 2026">
+  <meta name="twitter:description" content="Laporan kinerja IT Support &amp; Maintenance Technoland periode Juni – Desember 2026.">
+  <meta name="twitter:image" content="https://novialdy.github.io/dashboard-report-open_ticket/Logo-Technoland-1.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer=""></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F4F6F9;
+      color: #0F172A;
+      margin: 0;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .navy-card {
+      background: linear-gradient(135deg, #0B192C 0%, #152C4A 100%);
+      color: #FFFFFF;
+      border-radius: 14px;
+    }
+    .slide-hidden { display: none !important; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #FFFFFF !important; }
+      .card { box-shadow: none !important; border: 1px solid #CBD5E1 !important; }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.z-30{z-index:30}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.my-8{margin-top:2rem;margin-bottom:2rem}.mb-0\.5{margin-bottom:0.125rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-4{height:1rem}.h-64{height:16rem}.h-72{height:18rem}.h-8{height:2rem}.max-h-72{max-height:18rem}.min-h-\[380px\]{min-height:380px}.min-h-screen{min-height:100vh}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-4{width:1rem}.w-auto{width:auto}.w-full{width:100%}.w-px{width:1px}.min-w-0{min-width:0px}.min-w-\[210px\]{min-width:210px}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-xl{max-width:36rem}.max-w-xs{max-width:20rem}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249 / var(--tw-divide-opacity, 1))}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.break-words{overflow-wrap:break-word}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.bg-\[\#0B192C\]{--tw-bg-opacity:1;background-color:rgb(11 25 44 / var(--tw-bg-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-amber-50\/50{background-color:rgb(255 251 235 / 0.5)}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.object-contain{object-fit:contain}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.pb-20{padding-bottom:5rem}.pr-1{padding-right:0.25rem}.pr-4{padding-right:1rem}.pt-4{padding-top:1rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.pt-1{padding-top:0.25rem}.text-left{text-align:left}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-\[\#0B192C\]{--tw-text-opacity:1;color:rgb(11 25 44 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-600:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(37 99 235 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:col-span-1{grid-column:span 1 / span 1}.sm\:block{display:block}.sm\:flex{display:flex}.sm\:h-11{height:2.75rem}.sm\:h-72{height:18rem}.sm\:w-64{width:16rem}.sm\:flex-row{flex-direction:row}.sm\:flex-wrap{flex-wrap:wrap}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:p-10{padding:2.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-7{padding:1.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 768px){.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.z-30{z-index:30}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.my-8{margin-top:2rem;margin-bottom:2rem}.mb-0\.5{margin-bottom:0.125rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-4{height:1rem}.h-64{height:16rem}.h-72{height:18rem}.h-8{height:2rem}.max-h-72{max-height:18rem}.min-h-\[380px\]{min-height:380px}.min-h-screen{min-height:100vh}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-4{width:1rem}.w-auto{width:auto}.w-full{width:100%}.w-px{width:1px}.min-w-0{min-width:0px}.min-w-\[210px\]{min-width:210px}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-xl{max-width:36rem}.max-w-xs{max-width:20rem}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249 / var(--tw-divide-opacity, 1))}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.break-words{overflow-wrap:break-word}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.bg-\[\#0B192C\]{--tw-bg-opacity:1;background-color:rgb(11 25 44 / var(--tw-bg-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/50{background-color:rgb(255 251 235 / 0.5)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.object-contain{object-fit:contain}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-20{padding-bottom:5rem}.pr-1{padding-right:0.25rem}.pr-4{padding-right:1rem}.pt-1{padding-top:0.25rem}.pt-4{padding-top:1rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-\[\#0B192C\]{--tw-text-opacity:1;color:rgb(11 25 44 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-600:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(37 99 235 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:col-span-1{grid-column:span 1 / span 1}.sm\:block{display:block}.sm\:flex{display:flex}.sm\:h-11{height:2.75rem}.sm\:h-72{height:18rem}.sm\:w-64{width:16rem}.sm\:flex-row{flex-direction:row}.sm\:flex-wrap{flex-wrap:wrap}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:p-10{padding:2.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-7{padding:1.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="min-h-screen pb-20">
+
+  <!-- TOP EXECUTIVE BAR -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        
+        <!-- Brand / Title -->
+        <div class="flex items-center gap-3 min-w-0">
+          <img src="./Logo-Technoland-1.png" alt="Technoland Logo" class="h-10 sm:h-11 w-auto object-contain shrink-0" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+          <div id="logoFallback" style="display:none;" class="h-10 w-10 rounded-xl bg-[#0B192C] text-white items-center justify-center font-extrabold text-sm shrink-0">
+            TL
+          </div>
+          <div class="h-8 w-px bg-slate-200 hidden sm:block"></div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 mb-0.5">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                INTERIM / YTD • CUTOFF: 23 DES 2026
+              </span>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-blue-50 text-blue-700 border border-blue-200">
+                8 Hari Tersisa di FY 2026
+              </span>
+            </div>
+            <h1 class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 leading-snug break-words">
+              Annual IT Maintenance &amp; Support Review <span class="text-blue-700">— FY 2026</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- Controls (Responsive 2-col grid on mobile) -->
+        <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2">
+          <select id="statusFilter" class="col-span-2 sm:col-span-1 px-3 py-2 text-xs sm:text-sm font-medium bg-slate-50 border border-slate-300 rounded-lg text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-600">
+            <option value="ALL">Status: Semua Tiket</option>
+            <option value="Solved">Status: Solved</option>
+            <option value="Open">Status: Active / Open</option>
+            <option value="Force Close">Status: Force Close</option>
+          </select>
+
+          <label class="cursor-pointer inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path>
+            </svg>
+            <span>Update .xlsx</span>
+            <input id="excelUpload" type="file" accept=".xlsx,.xls,.csv" class="hidden">
+          </label>
+
+          <button id="toggleSlideBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-white bg-[#0B192C] hover:bg-slate-800 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5"></path>
+            </svg>
+            <span id="toggleSlideLabel">Slide Deck</span>
+          </button>
+
+          <button onclick="window.print()" type="button" class="col-span-2 sm:col-span-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 rounded-lg transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+            </svg>
+            <span>Export PDF</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN DASHBOARD VIEW -->
+  <main id="dashboardView" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-6">
+    
+    <!-- EXECUTIVE BANNER -->
+    <section class="navy-card p-5 sm:p-7">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+        <div class="space-y-2 max-w-3xl">
+          <div class="text-xs font-bold tracking-wider uppercase text-amber-300 flex items-center gap-1.5">
+            <span>●</span> YEAR-TO-DATE (YTD) OPERATIONAL PROGRESS • 10 JUNI – 23 DESEMBER 2026
+          </div>
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+            Laporan ini menyajikan posisi kinerja <strong>Interim (Belum Final Akhir Tahun)</strong> per tanggal <strong>23 Desember 2026</strong> berdasarkan data terbaru <code class="text-emerald-300 font-semibold">Note History Ticket Maintanance</code>. Seluruh grafik dan tabel otomatis menyesuaikan jika Anda mengunggah file Excel terbaru melalui tombol <strong>Update .xlsx</strong>.
+          </p>
+        </div>
+        <div class="bg-white/10 border border-white/15 rounded-xl p-4 shrink-0 min-w-[210px]">
+          <div class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold">Data Scope &amp; Target</div>
+          <div id="bannerTotal" class="text-2xl font-extrabold text-white mt-1">68 Tiket</div>
+          <div id="bannerProjection" class="text-xs text-emerald-300 mt-1">Proyeksi Final: 92.6% Solved</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPLOAD NOTICE (ONLY SHOWN AFTER EXCEL UPLOAD) -->
+    <div id="dataNotice" class="card p-3.5 border-blue-200 bg-blue-50 text-blue-900 text-xs sm:text-sm flex flex-wrap items-center justify-between gap-2 hidden">
+      <span id="dataNoticeText">Data diperbarui dari "Note History Ticket Maintanance.xlsx" (68 baris tiket).</span>
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" onclick="downloadUpdatedHtml()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+          </svg>
+          <span>Download index.html Terbaru</span>
+        </button>
+        <button type="button" onclick="resetDefaultData()" class="px-2.5 py-1.5 rounded-md bg-white border border-blue-200 text-blue-700 font-semibold hover:bg-blue-100">Reset Default</button>
+      </div>
+    </div>
+
+    <!-- KPI CARDS -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Total Tiket</div>
+        <div id="kpiTotal" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">68</div>
+        <div class="text-xs text-slate-500 mt-1">Periode Jun – Des 2026</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-emerald-700 uppercase tracking-wide">Solved Rate</div>
+        <div id="kpiSolvedRate" class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-2">91.2%</div>
+        <div id="kpiSolvedCount" class="text-xs text-slate-500 mt-1">62 tiket tuntas</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-amber-700 uppercase tracking-wide">Active / Open</div>
+        <div id="kpiOpenCount" class="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-2">1</div>
+        <div class="text-xs text-slate-500 mt-1">Perlu follow-up tutup buku</div>
+      </div>
+      <div class="card p-4 sm:p-5">
+        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Force Close</div>
+        <div id="kpiForceCount" class="text-2xl sm:text-3xl font-extrabold text-slate-700 mt-2">5</div>
+        <div class="text-xs text-slate-500 mt-1">Kendala garansi / klien</div>
+      </div>
+    </section>
+
+    <!-- CHARTS ROW 1 -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="card p-5 lg:col-span-2">
+        <div class="mb-4">
+          <h2 class="text-base font-bold text-slate-900">Tren Volume Tiket Bulanan</h2>
+          <p class="text-xs text-slate-500">Distribusi status Solved, Open, dan Force Close (Jun – Des 2026)</p>
+        </div>
+        <div class="h-64 sm:h-72 relative">
+          <canvas id="monthlyChart" style="box-sizing: border-box; display: block; height: 288px; width: 760px;" width="684" height="259"></canvas>
+          <p id="monthlyChartFallback" class="hidden text-xs text-slate-500 mt-2">Grafik sedang dimuat...</p>
+        </div>
+      </div>
+
+      <div class="card p-5">
+        <h2 class="text-base font-bold text-slate-900">Top Kategori Masalah</h2>
+        <p class="text-xs text-slate-500 mb-4">Proporsi isu utama IT Support</p>
+        <div class="h-64 sm:h-72 relative">
+          <canvas id="categoryChart" style="box-sizing: border-box; display: block; height: 288px; width: 347px;" width="312" height="259"></canvas>
+          <p id="categoryChartFallback" class="hidden text-xs text-slate-500 mt-2">Grafik sedang dimuat...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS ROW 2 -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="card p-5">
+        <h2 class="text-base font-bold text-slate-900">Top 8 Customer / Klien</h2>
+        <p class="text-xs text-slate-500 mb-4">Berdasarkan total permintaan tiket maintenance</p>
+        <div class="h-72 relative">
+          <canvas id="customerChart" style="box-sizing: border-box; display: block; height: 288px; width: 553px;" width="498" height="259"></canvas>
+          <p id="customerChartFallback" class="hidden text-xs text-slate-500 mt-2">Grafik sedang dimuat...</p>
+        </div>
+      </div>
+
+      <div class="card p-5 flex flex-col">
+        <div class="flex items-center justify-between mb-3 gap-2">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">Active / Open Backlog Watchlist</h2>
+            <p class="text-xs text-slate-500">Daftar tiket berjalan yang ditargetkan selesai sebelum 31 Des 2026</p>
+          </div>
+          <span id="backlogBadge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 shrink-0">1 Open</span>
+        </div>
+        <div id="backlogList" class="space-y-3 overflow-y-auto max-h-72 pr-1">
+        <div class="p-3.5 rounded-xl border border-amber-200 bg-amber-50/50 space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-slate-900">CASE 2026-09-010</span>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-800">Open</span>
+          </div>
+          <div class="text-sm font-semibold text-slate-800">Hardware-Heatsink</div>
+          <div class="text-xs text-slate-600">PT. Studio Rancang Ubran Plus • Sep 2026</div>
+          <div class="text-xs text-slate-500 pt-1">3 Nov sdh di PO. Menunggu spare part di akhir Desember ||| Perlu Pergantian sparepart heatsing</div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- DETAIL TABLE (AUTO-POPULATED AFTER EXCEL UPLOAD) -->
+    <section class="card p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+        <div>
+          <h2 class="text-base font-bold text-slate-900">Detail Riwayat Tiket</h2>
+          <p id="tableSubtitle" class="text-xs text-slate-500">Menampilkan seluruh 68 tiket dari file Excel yang baru diunggah.</p>
+        </div>
+        <input id="searchInput" type="text" placeholder="Cari Case ID, klien, atau kategori..." class="w-full sm:w-64 px-3 py-2 text-xs sm:text-sm bg-slate-50 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-slate-200 text-slate-500 uppercase text-[11px] tracking-wider">
+              <th class="py-2.5 pr-4 font-semibold">Case ID</th>
+              <th class="py-2.5 pr-4 font-semibold">Kategori</th>
+              <th class="py-2.5 pr-4 font-semibold">Bulan</th>
+              <th class="py-2.5 pr-4 font-semibold">Customer / User</th>
+              <th class="py-2.5 pr-4 font-semibold">Status</th>
+              <th class="py-2.5 font-semibold">Detail / Update</th>
+            </tr>
+          </thead>
+          <tbody id="ticketTableBody" class="divide-y divide-slate-100">
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-001</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">seluruh license tersebut sudah melewati masa after sales service dari WPS pusat selama 3 tahun, maka tidak bisa dilakukan reset license.
+Jadi seluruh license tersebut tidak bisa dipindah ke device lain.</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-002</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Paramount Enterprise int</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">25 june, limit aktivasi key sudah di naikkan, tapi saat di coba di user, masih belum bisa</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-003</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-SSD</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Ubran Plus</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Kamis 18 Juni 26, teknisi lenovo visit, replace SSD||Wait schedule visit dari teknisi Lenovo</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-004</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Close Jumat 19 Juni 26, karena salah open ticket pihak disti nya  || Selasa 17 Juni 26, sdh ada folow up by email dari microsoft to disti||Wait dari Disti (Bu Della)</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-005</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Info tim Disti, pembelian bkn di Technoland||Wait dari Disti (Pak Denny)</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-006</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-LCD</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Primacom Interbuana</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Selasa 17 Juni 26, sudah solved, pergantian layar oleh teknisi Dell|||Sudah di visti tgl 15 Juni 26, namun yg problem ada di garis kecil horizontal pada layar, ssd di simpan oleh user, laptop tdk membaca ssd karena ssd nya di lepas dan dismpen oleh user. akan di re-visit kembali untuk pergantian Layar</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-007</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Selasa 23 Juni, limit sudah di tambahi 2x oleh microsoft|Wait call dari Microsoft</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-008</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Kamis 25 Jun aktivasi limit key sudah di tambahkan|senin 22 jun 26, done raise ticket by disti to microsoft</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-06-009</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-Server</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jun 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. MNC Securitas</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-700">Force Close</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">waiting progress update perpanjang Warranty |Info Principal HPE, unit sdh tdk Warrany, menunggu konfrim terkait biaya</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-001</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MFA MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Korindo Group</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Sudah di Revoke MFA nya</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-002</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MFA MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Korindo Group</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">On Remote laptop user</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-003</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MFA MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Parkland World Indo</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Sudah di Revoke MFA nya</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-004</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MFA MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Korindo Group</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Sudah di Revoke MFA nya</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-005</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-700">Force Close</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">16 Jul sudah di up limit key nya</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-006</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Hwaeseung Indonesia</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">13 Jul Sudah di open ticket oleh Disti</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-007</td>
+          <td class="py-2.5 pr-4 text-slate-700">OnSite - Windows 11 (Install)</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Urban</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-008</td>
+          <td class="py-2.5 pr-4 text-slate-700">OnRemote - Windows 10</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sinergi Global Indonesia</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">update ke windows version 22H2</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-009</td>
+          <td class="py-2.5 pr-4 text-slate-700">AutoDesk</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Paramount Enterprises</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Silakan dilakukan pembersihan dan uninstall Autodeks dengan cara link berikut.
+https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Clean-uninstall.html
+
+
+bila sudah, coba dilakukan install ulang semua. 
+Untuk kedepannya permasalahan uninstall dan instalasi Autodesk, mohon pastikan dulu sdh mengikuti Langkah di link yang sudah saya berikan. Supaya issue nya tidak banyak terjadi keanehan. thx</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-07-010</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Jul 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Kendala tersebut terjadi karena Pergantiaan Dari Laptop Lama Ke Laptop Baru, sehingga  Ms Office 2024   perlu di lakukan instal</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-001</td>
+          <td class="py-2.5 pr-4 text-slate-700">AutoDesk</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Nataneka Asimetris</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-002</td>
+          <td class="py-2.5 pr-4 text-slate-700">OnSite - Windows 11 (Install)</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Ubran Plus</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-003</td>
+          <td class="py-2.5 pr-4 text-slate-700">OnRemote - Windows 1</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Ubran Plus</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-004</td>
+          <td class="py-2.5 pr-4 text-slate-700">Enscape</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Alam Sutera Reality, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-005</td>
+          <td class="py-2.5 pr-4 text-slate-700">OnRemote - Windows 11</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Ubran Plus</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Update Regedit</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-006</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-Harddisk</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Technoland</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">replace ssd, install win 11, set up login akun office 365</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-007</td>
+          <td class="py-2.5 pr-4 text-slate-700">Mikrotik</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Ubran Plus</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Setting mangle, queue</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-008</td>
+          <td class="py-2.5 pr-4 text-slate-700">Printer</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Ubran Plus</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Setting konfigurasi Printer Brother</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-009</td>
+          <td class="py-2.5 pr-4 text-slate-700">AutoDesk</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">CV. Genesis</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Untuk aktivasi lisensi AutoCAD tidak menggunakan Serial Number ya, sekarang untuk aktivasi menggunakan email saja. Berikut saya lampirkan untuk tutorialnya.</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-010</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-Harddisk</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Technoland</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">replace ssd, install win 11, set up login akun office 365</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-011</td>
+          <td class="py-2.5 pr-4 text-slate-700">Enscape</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Alam Sutera</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-012</td>
+          <td class="py-2.5 pr-4 text-slate-700">OnRemote - MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Ciputra</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Remote by Teams case MS 365 di Macbook</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-013</td>
+          <td class="py-2.5 pr-4 text-slate-700">OnRemote - MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Ciputra</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-014</td>
+          <td class="py-2.5 pr-4 text-slate-700">Sketchup - Enscape - Trimble</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Ciputra</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">-</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-015</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MFA MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-700">Force Close</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">OrderID dengan tidak Match, End User tidak melakukan pembelian Key tsb pada Technoland||9 sept sen email ke Sistech utk maksure antara OderID dengan Producy Kye |Sen 31 Agt dpt update : Nomor Order ID dgn Product Key Tidak Match</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-08-016</td>
+          <td class="py-2.5 pr-4 text-slate-700">Enscape</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Agu 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Alam Sutera Reality, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Sudah Meet dengan tim disti |Nanti arahkan user nya utk buka link ini http://localhost:30304/
+Setelah itu nanti arahkan user nya utk dijadwalkan zoom utk dibantu remote secara online apabila mereka sudah urgent utk disolve issue nya segera</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-001</td>
+          <td class="py-2.5 pr-4 text-slate-700">Teamviewer</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Medifarma Laboratiories</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Mohon dibantu untuk link aktivasi ini, waktu di klik,  Muncul pop up “We couldn't activate your license”.
+Terlampir capture screenshot..</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-002</td>
+          <td class="py-2.5 pr-4 text-slate-700">Trimble</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Miniso Lifestyle Trading Indonesia</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Aplikasi sdh bisa digunakan kembali, suka gagal sign in, namun nanti bisa sing in||Mau on Schedule mee teams hari jumat 4 Sept 2026</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-003</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-RAM</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Technoland</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Lepas RAM dan bersihkan</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-004</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">9 Sept sdh berhasil di tambahkan limit Aktivasi nya|4 Sept 2026 sdh di open ticket ke principal, nomor Ticket : 2609040010000649</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-005</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-700">Force Close</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">8 Sept Info dari Microsoft batas limit aktivasi sdh mencapai maksimum (5kali)|Masih Failure dan di open tiket ulang|16 Jul sudah di up limit key nya</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-006</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Rintis Sejahterah</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">15 Sept : Berikut nomor tiketnya : 2609150010000894</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-007</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Rintis Sejahterah</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">16 Sept : limit MAK Berhasil di tambahkan 2kali | 14 Sept : tiketnya sudah kami open ya dengan nomor : 2609140010000529</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-008</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi Windows Server 2022 Standard</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Merapi Utama Pharma</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">15 Sept : Done raise tiket : 2609150010000869</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-009</td>
+          <td class="py-2.5 pr-4 text-slate-700">Revoke Account Microsoft</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Ramayana</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">22 Sept : Done Revoke</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-010</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-Heatsink</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Studio Rancang Ubran Plus</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-800">Open</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">3 Nov sdh di PO. Menunggu spare part di akhir Desember ||| Perlu Pergantian sparepart heatsing</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-09-011</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Sep 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">29 Sept done aktivasi di tambah |28 Sept : Done raise tiket 2609280030001922</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-10-001</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Okt 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">19 Okt untuk product PowerPoint LTSC 2021 batas limit activasi telah di naikan ya
+untuk product Microsoft Excel LTSC 2021 microsoft tidak dapat menaikkan batas aktivasi lebih lanjut karena sudah mencapai limit 5|14 Okt  tiketnya sudah kami open ya dengan nomor : 261014003000089</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-10-002</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Okt 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">14 Okt tiketnya sudah kami open ya dengan nomor : 2610140030000957</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-10-003</td>
+          <td class="py-2.5 pr-4 text-slate-700">Hardware-Laptop</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Okt 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Ciputra Balai Property</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-700">Force Close</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">Dear team Lenovo IDO Premier
+
+Berikut saya lampirkan capture &amp; video hasil pengecekkan
+
+A1: Masuk ke BIOS (F1) dan konfirmasi apakah klik di pojok kiri atas berfungsi (Ya/Tidak).
+Ya
+A2: Masuk ke diagnostic (F10) dan konfirmasi apakah klik di pojok kiri atas berfungsi (Ya/Tidak).
+Ya</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-10-004</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Okt 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">20 Okt Done raise tiket 2610200030000458</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-10-005</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Okt 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">22 Okt Untuk issue "Increase Limit activation" tiketnya sudah kami open ya dengan nomor : 2610220030001492‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-001</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">4 Nov  Limit Activation Ms Office 2024 nya sudah di naikan ya menjadi 2. |2 Nov tiketnya sudah kami open ya dengan nomor : 2611020030001922‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-002</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">5 Nov  Limit Activation Ms Office 2024 nya sudah di naikan ya menjadi 2. Silahkan di coba Kembali aktivasi Office 2024 nya |4 Nov tiketnya sudah kami open ya dengan nomor : 2611040030000058‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-003</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">27 Nov Sudah bisa untuk di lakukan aktifasi Kembali ya||Di Synex : Disti minta kita cari tahu Subscription ID/Subscription GUID nya ||| Di sistech Order ID : 2bd0d16b2613, ada, tetapi product key bukan JMNF8. Dan Product key tsb, tidak ada di list Sistech||6 Nov tiketnya sudah kami open ya dengan nomor : 2611060030002615‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-004</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Paramount Enterprise</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">11 Nov Berikut info dari tim support : 
+
+We have received confirmation from our backend team that the activation limit has been successfully increased by 2, as requested.
+Please find the details below:
+Subscription name: Office LTSC Standard 2021
+Subscription GUID: c100cdd2-7f85-4795-ca61-9c9521bca33d
+Seat count: 1
+Purchase date: March 15, 2022
+First five characters of the impacted product key: BGDP6
+Activation limit increase: 2
+
+Silahkan aktivasi kembali, tiket kami close |9 Nov done raise ticket : 2611090030001338</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-005</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">15 Dec sdh dilakukan cek keseluruhan Order ID pada disti, tidak ada yg terhubung dgn Product Key yang di maksud |||  11 Dec Dear Pak @Rizky Novialdy, Terkait Product Excel LTSC 2021, Key : HCXFX Status kami check pending ||20 Nov Dear Pak @Kesuma Arditya  Bila  Product Key: HCXFX tidak cocok dengan order ID : 93b714b9510a . Bolehkan di infokan Product Key nya yang cocok dengan Order ID tersebut?||17 Nov Mohon update nya terkait invoice ID / ID Faktur ? |||12 Nov Dari dari order ID 93b714b9510a Bisa tolong infokan Invoice ID nya ? |||12 Nov Untuk issue "Increase Limit activation Ms Excel 2021" tiketnya sudah kami open ya dengan nomor : 2611120030002013‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-006</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">16 Nov Silahkan coba aktivasi kembali, tiket kami close | | 12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002831</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-007</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">25 Nov Untuk Ms Office 2021 ini sudah di naikan yg limit aktivasinya, silahkan di coba Kembali ||20 Nov Order ID: a5c898406098 
+Software: Office LTSC Standard 2021
+Purchase Date: December 15, 2021, at 12:49:21 UTC
+Product Key (First 5 Characters): WF8XQ |||17 Nov Bisa tolong info data berikut : Subscription ID : … ?|||12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002930‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-008</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">2 Dec kami open Kembali tiketnya dengan nomor : 2612020030003742||12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002881‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-009</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Paramount Enterprise</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">23 Nov Silahkan aktivasi kembali, tiket kami close || 20 Nov Done raise tiket : 2611200030000416</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-010</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">1 Des  (sdh di infokan ke Pak Bariq) Tim Support tidak bisa menemukan tenant nya yang mana dan resellernya menurut support bukan dari technoland. |||20 Nov tiketnya sudah kami open ya dengan nomor : 2611200030002877</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-011</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">26 Nov sudah bisa di lakukan aktivasi Kembali ya. Silahkan di coba dan di tunggu update nya || 23 Nov  tiketnya sudah kami open ya dengan nomor : 2611230030000718 ‎</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-11-012</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Nov 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">26 Nov sudah berhasil menaikan limit aksivasi |25 Nov tiketnya sudah kami open ya dengan nomor : 2611250030000832</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-12-001</td>
+          <td class="py-2.5 pr-4 text-slate-700">WatchGuard</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Des 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Asuransi Umum Mega</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">22 Dec info tim support WatchGuard perlu update System Windows||Number  Case # 02541823</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-12-002</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Des 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">16 Dec sudah di increase key |||14 Dec  Number case PAX30645609</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-12-003</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Des 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">23 Dec setelah di cek Disti Order ID yang diberikan berbeda dengan product Key yg diberikan  | 22 Dec baru di open Ticket</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-12-004</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Des 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">22 Dec sdh open ticket ke PT Tech Data |22 Dec baru di crosscek, ternyata beli nya sama Tech Data | 21 Dec [sdh di info ke pak bariq] Mohon maaf untuk Order ID : 9625f94240da tersebut setelah kami check internal sepertinya bukan pembelian di SMI (karena tidak ada juga di parter portal SMI)</td>
+        </tr>
+      
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">CASE 2026-12-005</td>
+          <td class="py-2.5 pr-4 text-slate-700">Aktivasi-MS Office 365</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">Des 2026</td>
+          <td class="py-2.5 pr-4 text-slate-700">PT. Sumber Alfaria Trijaya, Tbk</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span></td>
+          <td class="py-2.5 text-slate-600 max-w-xs">30 Dec limit aktivasi sudah di naikkan ||28 Dec tiketnya sudah kami open ya dengan nomor : 2612280030001211</td>
+        </tr>
+      </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- SLIDE DECK MODE (WRAPPED VIEW) -->
+  <section id="slideView" class="slide-hidden max-w-4xl mx-auto px-4 sm:px-6 pt-8">
+    <div class="navy-card p-6 sm:p-10 min-h-[380px] flex flex-col justify-between shadow-lg">
+      <div class="flex items-center justify-between text-xs uppercase tracking-wider text-slate-300">
+        <span>Executive Wrapped — FY 2026</span>
+        <span id="slideCounter">Slide 1 / 4</span>
+      </div>
+      <div id="slideContent" class="my-8 space-y-4"><div class="text-amber-300 text-xs font-bold uppercase tracking-wider">FY 2026 Overview</div>
+         <h2 class="text-3xl sm:text-5xl font-extrabold">68 Tiket Ditangani</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">Rekap kinerja IT Maintenance &amp; Support Technoland periode Juni – Desember 2026.</p></div>
+      <div class="flex items-center justify-between gap-3 pt-4 border-t border-white/15">
+        <button type="button" onclick="changeSlide(-1)" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-sm font-semibold text-white transition">← Sebelumnya</button>
+        <button type="button" onclick="toggleSlideMode()" class="px-4 py-2 rounded-lg bg-white text-[#0B192C] hover:bg-slate-100 text-sm font-bold transition">Kembali ke Dashboard</button>
+        <button type="button" onclick="changeSlide(1)" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-sm font-semibold text-white transition">Berikutnya →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFE INLINE SCRIPT -->
+  <script id="appScript">
+    const DEFAULT_SUMMARY = /*__DEFAULT_SUMMARY__*/{"total":68,"solved":62,"open":1,"forceClose":5,"projectedSolvedRate":92.6,"monthlyLabels":["Jun 2026","Jul 2026","Agu 2026","Sep 2026","Okt 2026","Nov 2026","Des 2026"],"monthlySolved":[8,9,15,9,4,12,5],"monthlyOpen":[0,0,0,1,0,0,0],"monthlyForce":[1,1,1,1,1,0,0],"categories":[{"name":"Aktivasi-MS Office 365","count":34},{"name":"Aktivasi-MFA MS Office 365","count":5},{"name":"AutoDesk","count":3},{"name":"Enscape","count":3},{"name":"OnSite - Windows 11 (Install)","count":2},{"name":"Hardware-Harddisk","count":2}],"customers":[{"name":"PT. Sumber Alfaria Trijaya, Tbk","count":29},{"name":"PT. Studio Rancang Ubran Plus","count":7},{"name":"PT. Korindo Group","count":3},{"name":"PT. Technoland","count":3},{"name":"PT. Ciputra","count":3},{"name":"PT. Alam Sutera Reality, Tbk","count":2},{"name":"PT. Rintis Sejahterah","count":2},{"name":"PT. Paramount Enterprise","count":2}],"backlog":[{"id":"CASE 2026-09-010","category":"Hardware-Heatsink","month":"Sep 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Open","info":"3 Nov sdh di PO. Menunggu spare part di akhir Desember ||| Perlu Pergantian sparepart heatsing"}],"sampleTickets":[{"id":"CASE 2026-06-001","category":"Aktivasi-MS Office 365","month":"Jun 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"seluruh license tersebut sudah melewati masa after sales service dari WPS pusat selama 3 tahun, maka tidak bisa dilakukan reset license.\r\nJadi seluruh license tersebut tidak bisa dipindah ke device lain."},{"id":"CASE 2026-06-002","category":"Aktivasi-MS Office 365","month":"Jun 2026","customer":"PT. Paramount Enterprise int","status":"Solved","info":"25 june, limit aktivasi key sudah di naikkan, tapi saat di coba di user, masih belum bisa"},{"id":"CASE 2026-06-003","category":"Hardware-SSD","month":"Jun 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Solved","info":"Kamis 18 Juni 26, teknisi lenovo visit, replace SSD||Wait schedule visit dari teknisi Lenovo"},{"id":"CASE 2026-06-004","category":"Aktivasi-MS Office 365","month":"Jun 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"Close Jumat 19 Juni 26, karena salah open ticket pihak disti nya  || Selasa 17 Juni 26, sdh ada folow up by email dari microsoft to disti||Wait dari Disti (Bu Della)"},{"id":"CASE 2026-06-005","category":"Aktivasi-MS Office 365","month":"Jun 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"Info tim Disti, pembelian bkn di Technoland||Wait dari Disti (Pak Denny)"},{"id":"CASE 2026-06-006","category":"Hardware-LCD","month":"Jun 2026","customer":"PT. Primacom Interbuana","status":"Solved","info":"Selasa 17 Juni 26, sudah solved, pergantian layar oleh teknisi Dell|||Sudah di visti tgl 15 Juni 26, namun yg problem ada di garis kecil horizontal pada layar, ssd di simpan oleh user, laptop tdk membaca ssd karena ssd nya di lepas dan dismpen oleh user. akan di re-visit kembali untuk pergantian Layar"},{"id":"CASE 2026-06-007","category":"Aktivasi-MS Office 365","month":"Jun 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"Selasa 23 Juni, limit sudah di tambahi 2x oleh microsoft|Wait call dari Microsoft"},{"id":"CASE 2026-06-008","category":"Aktivasi-MS Office 365","month":"Jun 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"Kamis 25 Jun aktivasi limit key sudah di tambahkan|senin 22 jun 26, done raise ticket by disti to microsoft"},{"id":"CASE 2026-06-009","category":"Hardware-Server","month":"Jun 2026","customer":"PT. MNC Securitas","status":"Force Close","info":"waiting progress update perpanjang Warranty |Info Principal HPE, unit sdh tdk Warrany, menunggu konfrim terkait biaya"},{"id":"CASE 2026-07-001","category":"Aktivasi-MFA MS Office 365","month":"Jul 2026","customer":"PT. Korindo Group","status":"Solved","info":"Sudah di Revoke MFA nya"},{"id":"CASE 2026-07-002","category":"Aktivasi-MFA MS Office 365","month":"Jul 2026","customer":"PT. Korindo Group","status":"Solved","info":"On Remote laptop user"},{"id":"CASE 2026-07-003","category":"Aktivasi-MFA MS Office 365","month":"Jul 2026","customer":"PT. Parkland World Indo","status":"Solved","info":"Sudah di Revoke MFA nya"},{"id":"CASE 2026-07-004","category":"Aktivasi-MFA MS Office 365","month":"Jul 2026","customer":"PT. Korindo Group","status":"Solved","info":"Sudah di Revoke MFA nya"},{"id":"CASE 2026-07-005","category":"Aktivasi-MS Office 365","month":"Jul 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Force Close","info":"16 Jul sudah di up limit key nya"},{"id":"CASE 2026-07-006","category":"Aktivasi-MS Office 365","month":"Jul 2026","customer":"PT. Hwaeseung Indonesia","status":"Solved","info":"13 Jul Sudah di open ticket oleh Disti"},{"id":"CASE 2026-07-007","category":"OnSite - Windows 11 (Install)","month":"Jul 2026","customer":"PT. Studio Rancang Urban","status":"Solved","info":"-"},{"id":"CASE 2026-07-008","category":"OnRemote - Windows 10","month":"Jul 2026","customer":"PT. Sinergi Global Indonesia","status":"Solved","info":"update ke windows version 22H2"},{"id":"CASE 2026-07-009","category":"AutoDesk","month":"Jul 2026","customer":"PT. Paramount Enterprises","status":"Solved","info":"Silakan dilakukan pembersihan dan uninstall Autodeks dengan cara link berikut.\r\nhttps://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Clean-uninstall.html\r\n\r\n\r\nbila sudah, coba dilakukan install ulang semua. \r\nUntuk kedepannya permasalahan uninstall dan instalasi Autodesk, mohon pastikan dulu sdh mengikuti Langkah di link yang sudah saya berikan. Supaya issue nya tidak banyak terjadi keanehan. thx"},{"id":"CASE 2026-07-010","category":"Aktivasi-MS Office 365","month":"Jul 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"Kendala tersebut terjadi karena Pergantiaan Dari Laptop Lama Ke Laptop Baru, sehingga  Ms Office 2024   perlu di lakukan instal"},{"id":"CASE 2026-08-001","category":"AutoDesk","month":"Agu 2026","customer":"PT. Nataneka Asimetris","status":"Solved","info":"-"},{"id":"CASE 2026-08-002","category":"OnSite - Windows 11 (Install)","month":"Agu 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Solved","info":"-"},{"id":"CASE 2026-08-003","category":"OnRemote - Windows 1","month":"Agu 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Solved","info":"-"},{"id":"CASE 2026-08-004","category":"Enscape","month":"Agu 2026","customer":"PT. Alam Sutera Reality, Tbk","status":"Solved","info":"-"},{"id":"CASE 2026-08-005","category":"OnRemote - Windows 11","month":"Agu 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Solved","info":"Update Regedit"},{"id":"CASE 2026-08-006","category":"Hardware-Harddisk","month":"Agu 2026","customer":"PT. Technoland","status":"Solved","info":"replace ssd, install win 11, set up login akun office 365"},{"id":"CASE 2026-08-007","category":"Mikrotik","month":"Agu 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Solved","info":"Setting mangle, queue"},{"id":"CASE 2026-08-008","category":"Printer","month":"Agu 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Solved","info":"Setting konfigurasi Printer Brother"},{"id":"CASE 2026-08-009","category":"AutoDesk","month":"Agu 2026","customer":"CV. Genesis","status":"Solved","info":"Untuk aktivasi lisensi AutoCAD tidak menggunakan Serial Number ya, sekarang untuk aktivasi menggunakan email saja. Berikut saya lampirkan untuk tutorialnya."},{"id":"CASE 2026-08-010","category":"Hardware-Harddisk","month":"Agu 2026","customer":"PT. Technoland","status":"Solved","info":"replace ssd, install win 11, set up login akun office 365"},{"id":"CASE 2026-08-011","category":"Enscape","month":"Agu 2026","customer":"PT. Alam Sutera","status":"Solved","info":"-"},{"id":"CASE 2026-08-012","category":"OnRemote - MS Office 365","month":"Agu 2026","customer":"PT. Ciputra","status":"Solved","info":"Remote by Teams case MS 365 di Macbook"},{"id":"CASE 2026-08-013","category":"OnRemote - MS Office 365","month":"Agu 2026","customer":"PT. Ciputra","status":"Solved","info":"-"},{"id":"CASE 2026-08-014","category":"Sketchup - Enscape - Trimble","month":"Agu 2026","customer":"PT. Ciputra","status":"Solved","info":"-"},{"id":"CASE 2026-08-015","category":"Aktivasi-MFA MS Office 365","month":"Agu 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Force Close","info":"OrderID dengan tidak Match, End User tidak melakukan pembelian Key tsb pada Technoland||9 sept sen email ke Sistech utk maksure antara OderID dengan Producy Kye |Sen 31 Agt dpt update : Nomor Order ID dgn Product Key Tidak Match"},{"id":"CASE 2026-08-016","category":"Enscape","month":"Agu 2026","customer":"PT. Alam Sutera Reality, Tbk","status":"Solved","info":"Sudah Meet dengan tim disti |Nanti arahkan user nya utk buka link ini http://localhost:30304/\r\nSetelah itu nanti arahkan user nya utk dijadwalkan zoom utk dibantu remote secara online apabila mereka sudah urgent utk disolve issue nya segera"},{"id":"CASE 2026-09-001","category":"Teamviewer","month":"Sep 2026","customer":"PT. Medifarma Laboratiories","status":"Solved","info":"Mohon dibantu untuk link aktivasi ini, waktu di klik,  Muncul pop up “We couldn't activate your license”.\r\nTerlampir capture screenshot.."},{"id":"CASE 2026-09-002","category":"Trimble","month":"Sep 2026","customer":"PT. Miniso Lifestyle Trading Indonesia","status":"Solved","info":"Aplikasi sdh bisa digunakan kembali, suka gagal sign in, namun nanti bisa sing in||Mau on Schedule mee teams hari jumat 4 Sept 2026"},{"id":"CASE 2026-09-003","category":"Hardware-RAM","month":"Sep 2026","customer":"PT. Technoland","status":"Solved","info":"Lepas RAM dan bersihkan"},{"id":"CASE 2026-09-004","category":"Aktivasi-MS Office 365","month":"Sep 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"9 Sept sdh berhasil di tambahkan limit Aktivasi nya|4 Sept 2026 sdh di open ticket ke principal, nomor Ticket : 2609040010000649"},{"id":"CASE 2026-09-005","category":"Aktivasi-MS Office 365","month":"Sep 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Force Close","info":"8 Sept Info dari Microsoft batas limit aktivasi sdh mencapai maksimum (5kali)|Masih Failure dan di open tiket ulang|16 Jul sudah di up limit key nya"},{"id":"CASE 2026-09-006","category":"Aktivasi-MS Office 365","month":"Sep 2026","customer":"PT. Rintis Sejahterah","status":"Solved","info":"15 Sept : Berikut nomor tiketnya : 2609150010000894"},{"id":"CASE 2026-09-007","category":"Aktivasi-MS Office 365","month":"Sep 2026","customer":"PT. Rintis Sejahterah","status":"Solved","info":"16 Sept : limit MAK Berhasil di tambahkan 2kali | 14 Sept : tiketnya sudah kami open ya dengan nomor : 2609140010000529"},{"id":"CASE 2026-09-008","category":"Aktivasi Windows Server 2022 Standard","month":"Sep 2026","customer":"PT. Merapi Utama Pharma","status":"Solved","info":"15 Sept : Done raise tiket : 2609150010000869"},{"id":"CASE 2026-09-009","category":"Revoke Account Microsoft","month":"Sep 2026","customer":"PT. Ramayana","status":"Solved","info":"22 Sept : Done Revoke"},{"id":"CASE 2026-09-010","category":"Hardware-Heatsink","month":"Sep 2026","customer":"PT. Studio Rancang Ubran Plus","status":"Open","info":"3 Nov sdh di PO. Menunggu spare part di akhir Desember ||| Perlu Pergantian sparepart heatsing"},{"id":"CASE 2026-09-011","category":"Aktivasi-MS Office 365","month":"Sep 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"29 Sept done aktivasi di tambah |28 Sept : Done raise tiket 2609280030001922"},{"id":"CASE 2026-10-001","category":"Aktivasi-MS Office 365","month":"Okt 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"19 Okt untuk product PowerPoint LTSC 2021 batas limit activasi telah di naikan ya\r\nuntuk product Microsoft Excel LTSC 2021 microsoft tidak dapat menaikkan batas aktivasi lebih lanjut karena sudah mencapai limit 5|14 Okt  tiketnya sudah kami open ya dengan nomor : 261014003000089"},{"id":"CASE 2026-10-002","category":"Aktivasi-MS Office 365","month":"Okt 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"14 Okt tiketnya sudah kami open ya dengan nomor : 2610140030000957"},{"id":"CASE 2026-10-003","category":"Hardware-Laptop","month":"Okt 2026","customer":"PT. Ciputra Balai Property","status":"Force Close","info":"Dear team Lenovo IDO Premier\r\n\r\nBerikut saya lampirkan capture & video hasil pengecekkan\r\n\r\nA1: Masuk ke BIOS (F1) dan konfirmasi apakah klik di pojok kiri atas berfungsi (Ya/Tidak).\r\nYa\r\nA2: Masuk ke diagnostic (F10) dan konfirmasi apakah klik di pojok kiri atas berfungsi (Ya/Tidak).\r\nYa"},{"id":"CASE 2026-10-004","category":"Aktivasi-MS Office 365","month":"Okt 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"20 Okt Done raise tiket 2610200030000458"},{"id":"CASE 2026-10-005","category":"Aktivasi-MS Office 365","month":"Okt 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"22 Okt Untuk issue \"Increase Limit activation\" tiketnya sudah kami open ya dengan nomor : 2610220030001492‎"},{"id":"CASE 2026-11-001","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"4 Nov  Limit Activation Ms Office 2024 nya sudah di naikan ya menjadi 2. |2 Nov tiketnya sudah kami open ya dengan nomor : 2611020030001922‎"},{"id":"CASE 2026-11-002","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"5 Nov  Limit Activation Ms Office 2024 nya sudah di naikan ya menjadi 2. Silahkan di coba Kembali aktivasi Office 2024 nya |4 Nov tiketnya sudah kami open ya dengan nomor : 2611040030000058‎"},{"id":"CASE 2026-11-003","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"27 Nov Sudah bisa untuk di lakukan aktifasi Kembali ya||Di Synex : Disti minta kita cari tahu Subscription ID/Subscription GUID nya ||| Di sistech Order ID : 2bd0d16b2613, ada, tetapi product key bukan JMNF8. Dan Product key tsb, tidak ada di list Sistech||6 Nov tiketnya sudah kami open ya dengan nomor : 2611060030002615‎"},{"id":"CASE 2026-11-004","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Paramount Enterprise","status":"Solved","info":"11 Nov Berikut info dari tim support : \r\n\r\nWe have received confirmation from our backend team that the activation limit has been successfully increased by 2, as requested.\r\nPlease find the details below:\r\nSubscription name: Office LTSC Standard 2021\r\nSubscription GUID: c100cdd2-7f85-4795-ca61-9c9521bca33d\r\nSeat count: 1\r\nPurchase date: March 15, 2022\r\nFirst five characters of the impacted product key: BGDP6\r\nActivation limit increase: 2\r\n\r\nSilahkan aktivasi kembali, tiket kami close |9 Nov done raise ticket : 2611090030001338"},{"id":"CASE 2026-11-005","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"15 Dec sdh dilakukan cek keseluruhan Order ID pada disti, tidak ada yg terhubung dgn Product Key yang di maksud |||  11 Dec Dear Pak @Rizky Novialdy, Terkait Product Excel LTSC 2021, Key : HCXFX Status kami check pending ||20 Nov Dear Pak @Kesuma Arditya  Bila  Product Key: HCXFX tidak cocok dengan order ID : 93b714b9510a . Bolehkan di infokan Product Key nya yang cocok dengan Order ID tersebut?||17 Nov Mohon update nya terkait invoice ID / ID Faktur ? |||12 Nov Dari dari order ID 93b714b9510a Bisa tolong infokan Invoice ID nya ? |||12 Nov Untuk issue \"Increase Limit activation Ms Excel 2021\" tiketnya sudah kami open ya dengan nomor : 2611120030002013‎"},{"id":"CASE 2026-11-006","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"16 Nov Silahkan coba aktivasi kembali, tiket kami close | | 12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002831"},{"id":"CASE 2026-11-007","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"25 Nov Untuk Ms Office 2021 ini sudah di naikan yg limit aktivasinya, silahkan di coba Kembali ||20 Nov Order ID: a5c898406098 \r\nSoftware: Office LTSC Standard 2021\r\nPurchase Date: December 15, 2021, at 12:49:21 UTC\r\nProduct Key (First 5 Characters): WF8XQ |||17 Nov Bisa tolong info data berikut : Subscription ID : … ?|||12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002930‎"},{"id":"CASE 2026-11-008","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"2 Dec kami open Kembali tiketnya dengan nomor : 2612020030003742||12 Nov tiketnya sudah kami open ya dengan nomor : 2611120030002881‎"},{"id":"CASE 2026-11-009","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Paramount Enterprise","status":"Solved","info":"23 Nov Silahkan aktivasi kembali, tiket kami close || 20 Nov Done raise tiket : 2611200030000416"},{"id":"CASE 2026-11-010","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"1 Des  (sdh di infokan ke Pak Bariq) Tim Support tidak bisa menemukan tenant nya yang mana dan resellernya menurut support bukan dari technoland. |||20 Nov tiketnya sudah kami open ya dengan nomor : 2611200030002877"},{"id":"CASE 2026-11-011","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"26 Nov sudah bisa di lakukan aktivasi Kembali ya. Silahkan di coba dan di tunggu update nya || 23 Nov  tiketnya sudah kami open ya dengan nomor : 2611230030000718 ‎"},{"id":"CASE 2026-11-012","category":"Aktivasi-MS Office 365","month":"Nov 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"26 Nov sudah berhasil menaikan limit aksivasi |25 Nov tiketnya sudah kami open ya dengan nomor : 2611250030000832"},{"id":"CASE 2026-12-001","category":"WatchGuard","month":"Des 2026","customer":"PT. Asuransi Umum Mega","status":"Solved","info":"22 Dec info tim support WatchGuard perlu update System Windows||Number  Case # 02541823"},{"id":"CASE 2026-12-002","category":"Aktivasi-MS Office 365","month":"Des 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"16 Dec sudah di increase key |||14 Dec  Number case PAX30645609"},{"id":"CASE 2026-12-003","category":"Aktivasi-MS Office 365","month":"Des 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"23 Dec setelah di cek Disti Order ID yang diberikan berbeda dengan product Key yg diberikan  | 22 Dec baru di open Ticket"},{"id":"CASE 2026-12-004","category":"Aktivasi-MS Office 365","month":"Des 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"22 Dec sdh open ticket ke PT Tech Data |22 Dec baru di crosscek, ternyata beli nya sama Tech Data | 21 Dec [sdh di info ke pak bariq] Mohon maaf untuk Order ID : 9625f94240da tersebut setelah kami check internal sepertinya bukan pembelian di SMI (karena tidak ada juga di parter portal SMI)"},{"id":"CASE 2026-12-005","category":"Aktivasi-MS Office 365","month":"Des 2026","customer":"PT. Sumber Alfaria Trijaya, Tbk","status":"Solved","info":"30 Dec limit aktivasi sudah di naikkan ||28 Dec tiketnya sudah kami open ya dengan nomor : 2612280030001211"}]}/*__END_DEFAULT_SUMMARY__*/;
+
+    let activeTickets = [...(DEFAULT_SUMMARY.sampleTickets || [])];
+    let usingCustomExcel = false;
+    let currentSlide = 0;
+    let monthlyChartInstance = null;
+    let categoryChartInstance = null;
+    let customerChartInstance = null;
+
+    // Helper: cari nilai kolom tanpa peduli huruf besar/kecil atau spasi berlebih
+    function getField(row, candidates, fallback = '') {
+      const keys = Object.keys(row);
+      for (const c of candidates) {
+        const target = c.toLowerCase().replace(/[^a-z0-9]/g, '');
+        const found = keys.find(k => k.toLowerCase().replace(/[^a-z0-9]/g, '') === target);
+        if (found && String(row[found]).trim() !== '') {
+          return String(row[found]).trim();
+        }
+      }
+      return fallback;
+    }
+
+    // Urutan bulan agar grafik Tren Volume Bulanan tidak acak
+    const MONTH_ORDER = ['jan', 'feb', 'mar', 'apr', 'mei', 'may', 'jun', 'jul', 'agu', 'aug', 'sep', 'okt', 'oct', 'nov', 'des', 'dec'];
+    function monthSortValue(label) {
+      const s = String(label || '').toLowerCase();
+      const idx = MONTH_ORDER.findIndex(m => s.includes(m));
+      return idx === -1 ? 99 : idx;
+    }
+
+    // Konversi angka serial tanggal Excel (mis. 46174) menjadi nama bulan (Jun 2026)
+    function formatMonth(val) {
+      if (val === '' || val === null || val === undefined) return 'Lainnya';
+      const num = Number(val);
+      if (!isNaN(num) && num > 40000 && num < 60000) {
+        const date = new Date(Math.round((num - 25569) * 86400 * 1000));
+        const months = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+        return `${months[date.getUTCMonth()]} ${date.getUTCFullYear()}`;
+      }
+      return String(val).trim();
+    }
+
+    function normalizeStatus(val) {
+      const s = String(val || '').trim().toLowerCase();
+      if (s.includes('force')) return 'Force Close';
+      if (s.includes('open') || s.includes('progress') || s.includes('active')) return 'Open';
+      return 'Solved';
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function getStatusBadge(status) {
+      if (status === 'Solved') {
+        return '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">Solved</span>';
+      }
+      if (status === 'Open') {
+        return '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-100 text-amber-800">Open</span>';
+      }
+      return '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-200 text-slate-700">Force Close</span>';
+    }
+
+    function renderKPIs(summary) {
+      const solvedRate = summary.total > 0 ? ((summary.solved / summary.total) * 100).toFixed(1) : '0.0';
+      const projRate = summary.total > 0 ? (((summary.solved + summary.open) / summary.total) * 100).toFixed(1) : '0.0';
+      document.getElementById('bannerTotal').textContent = summary.total + ' Tiket';
+      document.getElementById('bannerProjection').textContent = 'Proyeksi Final: ' + projRate + '% Solved';
+      document.getElementById('kpiTotal').textContent = summary.total;
+      document.getElementById('kpiSolvedRate').textContent = solvedRate + '%';
+      document.getElementById('kpiSolvedCount').textContent = summary.solved + ' tiket tuntas';
+      document.getElementById('kpiOpenCount').textContent = summary.open;
+      document.getElementById('kpiForceCount').textContent = summary.forceClose;
+      document.getElementById('backlogBadge').textContent = summary.open + ' Open';
+    }
+
+    function renderBacklog(list) {
+      const container = document.getElementById('backlogList');
+      if (!list.length) {
+        container.innerHTML = '<div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium">Tidak ada tiket Open pada filter ini.</div>';
+        return;
+      }
+      container.innerHTML = list.map(t => `
+        <div class="p-3.5 rounded-xl border border-amber-200 bg-amber-50/50 space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-slate-900">${escapeHtml(t.id)}</span>
+            ${getStatusBadge(t.status)}
+          </div>
+          <div class="text-sm font-semibold text-slate-800">${escapeHtml(t.category)}</div>
+          <div class="text-xs text-slate-600">${escapeHtml(t.customer)} • ${escapeHtml(t.month)}</div>
+          ${t.info ? `<div class="text-xs text-slate-500 pt-1">${escapeHtml(t.info)}</div>` : ''}
+        </div>
+      `).join('');
+    }
+
+    function renderTable() {
+      const statusFilter = document.getElementById('statusFilter').value;
+      const query = document.getElementById('searchInput').value.trim().toLowerCase();
+      const filtered = activeTickets.filter(t => {
+        const matchStatus = statusFilter === 'ALL' || t.status === statusFilter;
+        const text = `${t.id} ${t.category} ${t.month} ${t.customer} ${t.status} ${t.info}`.toLowerCase();
+        return matchStatus && (!query || text.includes(query));
+      });
+
+      const tbody = document.getElementById('ticketTableBody');
+      if (!filtered.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="py-6 text-center text-slate-500">Tidak ada tiket yang cocok dengan filter.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = filtered.map(t => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 pr-4 font-semibold text-slate-900 whitespace-nowrap">${escapeHtml(t.id)}</td>
+          <td class="py-2.5 pr-4 text-slate-700">${escapeHtml(t.category)}</td>
+          <td class="py-2.5 pr-4 text-slate-600 whitespace-nowrap">${escapeHtml(t.month)}</td>
+          <td class="py-2.5 pr-4 text-slate-700">${escapeHtml(t.customer)}</td>
+          <td class="py-2.5 pr-4 whitespace-nowrap">${getStatusBadge(t.status)}</td>
+          <td class="py-2.5 text-slate-600 max-w-xs">${escapeHtml(t.info || '-')}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderCharts(summary) {
+      if (typeof Chart === 'undefined') {
+        ['monthlyChartFallback', 'categoryChartFallback', 'customerChartFallback'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) {
+            el.textContent = 'Grafik membutuhkan koneksi CDN Chart.js. Data KPI dan daftar tiket tetap tampil.';
+            el.classList.remove('hidden');
+          }
+        });
+        return;
+      }
+
+      if (monthlyChartInstance) monthlyChartInstance.destroy();
+      if (categoryChartInstance) categoryChartInstance.destroy();
+      if (customerChartInstance) customerChartInstance.destroy();
+
+      ['monthlyChartFallback', 'categoryChartFallback', 'customerChartFallback'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+
+      monthlyChartInstance = new Chart(document.getElementById('monthlyChart'), {
+        type: 'bar',
+        data: {
+          labels: summary.monthlyLabels,
+          datasets: [
+            { label: 'Solved', data: summary.monthlySolved, backgroundColor: '#10B981', borderRadius: 6 },
+            { label: 'Open', data: summary.monthlyOpen, backgroundColor: '#F59E0B', borderRadius: 6 },
+            { label: 'Force Close', data: summary.monthlyForce, backgroundColor: '#64748B', borderRadius: 6 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } },
+          plugins: { legend: { position: 'bottom' } }
+        }
+      });
+
+      categoryChartInstance = new Chart(document.getElementById('categoryChart'), {
+        type: 'doughnut',
+        data: {
+          labels: summary.categories.map(c => c.name),
+          datasets: [{
+            data: summary.categories.map(c => c.count),
+            backgroundColor: ['#0B192C', '#2563EB', '#0EA5E9', '#10B981', '#F59E0B', '#94A3B8'],
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } } }
+        }
+      });
+
+      customerChartInstance = new Chart(document.getElementById('customerChart'), {
+        type: 'bar',
+        data: {
+          labels: summary.customers.map(c => c.name),
+          datasets: [{
+            label: 'Jumlah Tiket',
+            data: summary.customers.map(c => c.count),
+            backgroundColor: '#2563EB',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { x: { beginAtZero: true } }
+        }
+      });
+    }
+
+    function buildSummaryFromTickets(tickets) {
+      const solved = tickets.filter(t => t.status === 'Solved').length;
+      const open = tickets.filter(t => t.status === 'Open').length;
+      const forceClose = tickets.filter(t => t.status === 'Force Close').length;
+
+      const monthMap = {};
+      const catMap = {};
+      const custMap = {};
+
+      tickets.forEach(t => {
+        const m = t.month || 'Lainnya';
+        if (!monthMap[m]) monthMap[m] = { Solved: 0, Open: 0, 'Force Close': 0 };
+        monthMap[m][t.status] = (monthMap[m][t.status] || 0) + 1;
+
+        const c = t.category || 'Lainnya';
+        catMap[c] = (catMap[c] || 0) + 1;
+
+        const cu = t.customer || 'Tidak Diketahui';
+        custMap[cu] = (custMap[cu] || 0) + 1;
+      });
+
+      const monthlyLabels = Object.keys(monthMap).sort((a, b) => monthSortValue(a) - monthSortValue(b));
+      return {
+        total: tickets.length,
+        solved,
+        open,
+        forceClose,
+        projectedSolvedRate: tickets.length > 0 ? Number((((solved + open) / tickets.length) * 100).toFixed(1)) : 0,
+        monthlyLabels,
+        monthlySolved: monthlyLabels.map(m => monthMap[m].Solved || 0),
+        monthlyOpen: monthlyLabels.map(m => monthMap[m].Open || 0),
+        monthlyForce: monthlyLabels.map(m => monthMap[m]['Force Close'] || 0),
+        categories: Object.entries(catMap).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([name, count]) => ({ name, count })),
+        customers: Object.entries(custMap).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([name, count]) => ({ name, count })),
+        backlog: tickets.filter(t => t.status === 'Open'),
+        sampleTickets: tickets
+      };
+    }
+
+    function getCurrentSummary() {
+      return usingCustomExcel ? buildSummaryFromTickets(activeTickets) : DEFAULT_SUMMARY;
+    }
+
+    function renderSlides() {
+      const s = getCurrentSummary();
+      const solvedRate = s.total > 0 ? ((s.solved / s.total) * 100).toFixed(1) : '0.0';
+      const projRate = s.total > 0 ? (((s.solved + s.open) / s.total) * 100).toFixed(1) : '0.0';
+      const topCat = s.categories[0] ? s.categories[0].name : '-';
+      const topCust = s.customers[0] ? s.customers[0].name : '-';
+
+      const slides = [
+        `<div class="text-amber-300 text-xs font-bold uppercase tracking-wider">FY 2026 Overview</div>
+         <h2 class="text-3xl sm:text-5xl font-extrabold">${s.total} Tiket Ditangani</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">Rekap kinerja IT Maintenance &amp; Support Technoland periode Juni – Desember 2026.</p>`,
+        `<div class="text-emerald-300 text-xs font-bold uppercase tracking-wider">Penyelesaian Tiket</div>
+         <h2 class="text-3xl sm:text-5xl font-extrabold">${solvedRate}% Solved</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">${s.solved} tiket tuntas, ${s.open} tiket Open berjalan, dan ${s.forceClose} Force Close. Proyeksi akhir tahun: <strong>${projRate}%</strong>.</p>`,
+        `<div class="text-blue-300 text-xs font-bold uppercase tracking-wider">Fokus Masalah &amp; Klien</div>
+         <h2 class="text-2xl sm:text-4xl font-extrabold">${escapeHtml(topCat)}</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">Kategori paling sering muncul, dengan klien terbanyak berasal dari <strong>${escapeHtml(topCust)}</strong>.</p>`,
+        `<div class="text-amber-300 text-xs font-bold uppercase tracking-wider">Tindak Lanjut Tutup Buku</div>
+         <h2 class="text-3xl sm:text-5xl font-extrabold">${s.open} Active Backlog</h2>
+         <p class="text-slate-200 text-sm sm:text-lg max-w-xl">Prioritaskan penyelesaian tiket Open sebelum 31 Desember 2026 untuk mencapai target performa maksimal.</p>`
+      ];
+
+      document.getElementById('slideCounter').textContent = `Slide ${currentSlide + 1} / ${slides.length}`;
+      document.getElementById('slideContent').innerHTML = slides[currentSlide];
+    }
+
+    function toggleSlideMode() {
+      const dash = document.getElementById('dashboardView');
+      const slide = document.getElementById('slideView');
+      const label = document.getElementById('toggleSlideLabel');
+      const isShowingSlide = !slide.classList.contains('slide-hidden');
+      if (isShowingSlide) {
+        slide.classList.add('slide-hidden');
+        dash.classList.remove('slide-hidden');
+        label.textContent = 'Slide Deck';
+      } else {
+        dash.classList.add('slide-hidden');
+        slide.classList.remove('slide-hidden');
+        label.textContent = 'Dashboard';
+        renderSlides();
+      }
+    }
+
+    function changeSlide(delta) {
+      currentSlide = (currentSlide + delta + 4) % 4;
+      renderSlides();
+    }
+
+    function resetDefaultData() {
+      usingCustomExcel = false;
+      activeTickets = [...(DEFAULT_SUMMARY.sampleTickets || [])];
+      document.getElementById('dataNotice').classList.add('hidden');
+      document.getElementById('tableSubtitle').innerHTML = 'Menampilkan ringkasan aktif. Unggah file <strong>.xlsx</strong> untuk menampilkan seluruh 67+ baris detail tiket.';
+      renderAll();
+    }
+
+    // Download file index.html baru dengan data hasil upload Excel sudah tertanam permanen
+    function downloadUpdatedHtml() {
+      const updatedSummary = buildSummaryFromTickets(activeTickets);
+      const clone = document.documentElement.cloneNode(true);
+
+      // Sembunyikan banner upload notice pada file yang diunduh
+      const noticeEl = clone.querySelector('#dataNotice');
+      if (noticeEl) noticeEl.classList.add('hidden');
+
+      // Perbarui meta description untuk preview WhatsApp
+      const solvedRate = updatedSummary.total > 0 ? ((updatedSummary.solved / updatedSummary.total) * 100).toFixed(1) : '0.0';
+      const ogDesc = clone.querySelector('meta[property="og:description"]');
+      if (ogDesc) {
+        ogDesc.setAttribute('content', `Interim YTD Report FY 2026: ${updatedSummary.total} Tiket | ${solvedRate}% Solved (${updatedSummary.solved} tuntas) | ${updatedSummary.open} Open.`);
+      }
+
+      // Tanamkan data baru menggantikan DEFAULT_SUMMARY
+      const scriptEl = clone.querySelector('#appScript');
+      if (scriptEl) {
+        const regex = /\/\*__DEFAULT_SUMMARY__\*\/[\s\S]*?\/\*__END_DEFAULT_SUMMARY__\*\//;
+        const replacement = `/*__DEFAULT_SUMMARY__*/${JSON.stringify(updatedSummary)}/*__END_DEFAULT_SUMMARY__*/`;
+        scriptEl.textContent = scriptEl.textContent.replace(regex, replacement);
+      }
+
+      const finalHtml = '<!DOCTYPE html>\n' + clone.outerHTML;
+      const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function renderAll() {
+      const summary = getCurrentSummary();
+      renderKPIs(summary);
+      renderBacklog(summary.backlog);
+      renderTable();
+      renderCharts(summary);
+      renderSlides();
+    }
+
+    function initApp() {
+      document.getElementById('toggleSlideBtn').addEventListener('click', toggleSlideMode);
+      document.getElementById('statusFilter').addEventListener('change', renderTable);
+      document.getElementById('searchInput').addEventListener('input', renderTable);
+
+      document.getElementById('excelUpload').addEventListener('change', function (e) {
+        const file = e.target.files[0];
+        if (!file) return;
+        if (typeof XLSX === 'undefined') {
+          alert('Library Excel (SheetJS) belum selesai dimuat. Pastikan koneksi internet aktif.');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = function (evt) {
+          try {
+            const wb = XLSX.read(new Uint8Array(evt.target.result), { type: 'array' });
+            const sheet = wb.Sheets[wb.SheetNames[0]];
+            // Header Excel berada di baris ke-3 (index 2 pada SheetJS)
+            const rows = XLSX.utils.sheet_to_json(sheet, { range: 2, defval: '' })
+              .filter(r => {
+                const noVal = getField(r, ['No.', 'No', 'Nomor'], '');
+                const idVal = getField(r, ['Number Case', 'Case ID', 'No Case', 'Ticket ID', 'ID'], '');
+                return noVal !== '' || idVal !== '';
+              });
+
+            if (!rows.length) {
+              alert('File Excel kosong atau header tidak ditemukan di baris ke-3.');
+              return;
+            }
+
+            activeTickets = rows.map((r, i) => ({
+              id: getField(r, ['Number Case', 'Case ID', 'No Case', 'Ticket ID', 'ID'], `CASE-${i + 1}`),
+              category: getField(r, ['Ticket Category', 'Category', 'Kategori'], 'Lainnya'),
+              month: formatMonth(getField(r, ['Periode Month', 'Month', 'Bulan', 'Periode'], 'Lainnya')),
+              customer: getField(r, ['Customer/user', 'Customer / User', 'Customer', 'User', 'Client', 'Klien'], 'Tidak Diketahui'),
+              status: normalizeStatus(getField(r, ['Status', 'Status Ticket', 'Ticket Status'], '')),
+              info: getField(r, ['Update Info', 'Detail Issue', 'Detail / Update', 'Detail', 'Update', 'Keterangan', 'Notes'], '')
+            }));
+
+            usingCustomExcel = true;
+            document.getElementById('statusFilter').value = 'ALL';
+            document.getElementById('searchInput').value = '';
+            document.getElementById('dataNoticeText').textContent = `Data diperbarui dari "${file.name}" (${activeTickets.length} baris tiket).`;
+            document.getElementById('dataNotice').classList.remove('hidden');
+            document.getElementById('tableSubtitle').textContent = `Menampilkan seluruh ${activeTickets.length} tiket dari file Excel yang baru diunggah.`;
+            renderAll();
+          } catch (err) {
+            alert('Gagal membaca file Excel: ' + err.message);
+          }
+        };
+        reader.readAsArrayBuffer(file);
+        e.target.value = ''; // reset input agar bisa upload file yang sama ulang
+      });
+
+      // Render pertama kali segera agar tidak blank di HP
+      renderAll();
+
+      // Coba render ulang grafik setelah CDN defer selesai dimuat
+      window.addEventListener('load', () => {
+        renderCharts(getCurrentSummary());
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
+
+
+</body></html>
